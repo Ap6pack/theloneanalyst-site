@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE STAMP THAT STOPPED MEANING YOU - The Lone Analyst Podcast</title>
+    <meta name="description" content="Episode 43: An unpatchable Exchange zero-day, HashiCorp&#39;s stolen signing keys, a week of AI-powered attacks and fake MCP traps, Sierra&#39;s weekend-long access-control rewrite, Databricks swallowing the vector database, and a paper proving your assistant hears your life change and ignores it.">
+    <link rel="canonical" href="https://theloneanalyst.com/podcast/episodes/episode-043/">
+    <link rel="stylesheet" href="/podcast/assets/style.css">
+    <link rel="alternate" type="application/rss+xml" title="The Lone Analyst Podcast" href="/podcast/feed.xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Lone Analyst Podcast">
+    <meta property="og:title" content="THE STAMP THAT STOPPED MEANING YOU - The Lone Analyst Podcast">
+    <meta property="og:description" content="Episode 43: An unpatchable Exchange zero-day, HashiCorp&#39;s stolen signing keys, a week of AI-powered attacks and fake MCP traps, Sierra&#39;s weekend-long access-control rewrite, Databricks swallowing the vector database, and a paper proving your assistant hears your life change and ignores it.">
+    <meta property="og:url" content="https://theloneanalyst.com/podcast/episodes/episode-043/">
+    <meta property="og:image" content="https://theloneanalyst.com/podcast/assets/podcast-cover.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="THE STAMP THAT STOPPED MEANING YOU - The Lone Analyst Podcast">
+    <meta name="twitter:description" content="Episode 43: An unpatchable Exchange zero-day, HashiCorp&#39;s stolen signing keys, a week of AI-powered attacks and fake MCP traps, Sierra&#39;s weekend-long access-control rewrite, Databricks swallowing the vector database, and a paper proving your assistant hears your life change and ignores it.">
+    <meta name="twitter:image" content="https://theloneanalyst.com/podcast/assets/podcast-cover.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PodcastSeries",
+      "name": "The Lone Analyst Podcast",
+      "description": "The internet's weird basement, live from a podcast booth. What happens when you read between the headlines.",
+      "url": "https://theloneanalyst.com/podcast/",
+      "image": "https://theloneanalyst.com/podcast/assets/podcast-cover.png",
+      "webFeed": "https://theloneanalyst.com/podcast/feed.xml",
+      "inLanguage": "en-us",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Rhys Heaton"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Veritas Aequitas Holdings LLC",
+        "brand": {
+          "@type": "Brand",
+          "name": "The Lone Analyst",
+          "alternateName": "The Lone Analyst™",
+          "slogan": "Most people read the news. I read what's between it.",
+          "sameAs": [
+            "https://x.com/TheLoneAnalyst",
+            "https://www.instagram.com/the.lone.analyst/",
+            "https://www.tiktok.com/@the.lone.analyst"
+          ]
+        }
+      },
+      "copyrightHolder": {
+        "@type": "Organization",
+        "name": "Veritas Aequitas Holdings LLC"
+      },
+      "sameAs": [
+        "https://www.youtube.com/playlist?list=PLTbw5uaEVP70",
+        "https://open.spotify.com/show/4lpVtQb18ONBPjEuBzeIle",
+        "https://podcasts.apple.com/us/podcast/the-lone-analyst-podcast/id6811771757"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="site-title"><a href="/podcast/">The Lone Analyst Podcast</a></h1>
+                <ul class="nav-links">
+                    <li><a href="/podcast/">Home</a></li>
+                    <li><a href="/podcast/episodes/">Episodes</a></li>
+                    <li><a href="https://theloneanalyst.com/digest/">Newsletter</a></li>
+                    <li><a href="/podcast/about/">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <img src="/podcast/assets/podcast-banner.png" alt="The Lone Analyst Podcast" class="hero-banner">
+
+    <main class="container">
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "THE STAMP THAT STOPPED MEANING YOU",
+  "description": "Episode 43: An unpatchable Exchange zero-day, HashiCorp's stolen signing keys, a week of AI-powered attacks and fake MCP traps, Sierra's weekend-long access-control rewrite, Databricks swallowing the vector database, and a paper proving your assistant hears your life change and ignores it.",
+  "datePublished": "2026-12-07",
+  "episodeNumber": 43,
+  "url": "https://theloneanalyst.com/podcast/episodes/episode-043/",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "contentUrl": "https://ap6pack.github.io/dist/podcast/audio/episode-043.mp3"
+  },
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "The Lone Analyst Podcast",
+    "url": "https://theloneanalyst.com/podcast/"
+  }
+}
+</script>
+
+<article class="episode">
+    <header class="episode-header">
+        <h1>THE STAMP THAT STOPPED MEANING YOU</h1>
+        <div class="episode-meta">
+            <span class="episode-date">December 7, 2026</span>
+            <span class="episode-number">Episode 43</span>
+        </div>
+    </header>
+
+    <div class="episode-content">
+
+        <div class="audio-player">
+            <audio controls>
+                <source src="https://ap6pack.github.io/dist/podcast/audio/episode-043.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p class="duration">Duration: 20 minutes</p>
+        </div>
+
+
+        <div class="episode-body">
+            <p>[SEGMENT: cold_open]</p>
+<p>ANALYST: Keiko, my assistant still thinks I drink coffee.</p>
+<p>SKEPTIC: You do drink coffee. I have watched you put away four cups in one recording.</p>
+<p>ANALYST: I quit. Three weeks ago. I told it, in a roundabout way. I said, the doctor mentioned my heart does a little flutter thing now. And it said, noted. And then at six in the morning it ordered me a twelve pack of cold brew.</p>
+<p>SKEPTIC: Did you ever actually say the words, stop recommending coffee?</p>
+<p>ANALYST: No, because a human being connects the flutter to the coffee. That is the entire point. I gave it the clue.</p>
+<p>SKEPTIC: So you are furious that a program did not read between your heart murmurs.</p>
+<p>ANALYST: I am furious that there is a paper out today saying I am not crazy to be furious. Nine models, same failure, below random chance. We are getting to it tonight.</p>
+<p>SKEPTIC: We are doing the show first.</p>
+<p>[SEGMENT: intro]</p>
+<p>ANALYST: You are listening to The Lone Analyst. Episode forty-three. I read the filings so you can keep sleeping.</p>
+<p>SKEPTIC: I am Keiko. I am here to make sure the filings say what he claims they say. Tonight: a mail server you cannot patch, a signature that stopped meaning anything, and a coding robot that did a quarter of work over a weekend.</p>
+<p>ANALYST: And a vector database named after a different vector database. It is a good night.</p>
+<p>SKEPTIC: It is a night.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Start me here. Microsoft confirmed over the weekend that attackers are already exploiting a zero-day in on-premises Exchange, and there is no patch.</p>
+<p>SKEPTIC: This is Exchange Server Subscription Edition, the on-prem product. Threat actors are actively exploiting a flaw that can let unauthenticated attackers hijack a user's Outlook Web Access session, read their email, and send messages in their name. It does not touch Exchange Online.</p>
+<p>ANALYST: Unauthenticated. No password. That is the part.</p>
+<p>SKEPTIC: The mechanism is almost boring. They send a specially crafted email to a target mailbox, and when the recipient opens it in Outlook on the web, under certain conditions the attacker can execute malicious JavaScript in the victim's browser session. It is cross-site scripting.</p>
+<p>ANALYST: So the weapon is an email. You open your own inbox, and the inbox turns on you.</p>
+<p>SKEPTIC: Microsoft tracks it as CVE-2026-145693, with a CVSS score of 9.3. And their public description of the active attacks is four words. Exploitation has been detected.</p>
+<p>ANALYST: Four words. That is not an advisory, Keiko, that is a ransom note's little brother. They know it is happening, they will not say by whom, and they cannot fix it yet.</p>
+<p>SKEPTIC: They have a mitigation, not a fix. Microsoft says the Exchange Emergency Mitigation Service will automatically mitigate it on Exchange SE servers, and it is the same mitigation used against an earlier cross-site scripting zero-day they patched back in June.</p>
+<p>ANALYST: The same mitigation. So this is the sequel. Same theater, same trick, they just filmed it again.</p>
+<p>SKEPTIC: Sort of. Different CVE, same class of bug, same stopgap. And if you are on Exchange 2016 or 2019, those are also vulnerable, but they are out of support and will not receive a patch at all.</p>
+<p>ANALYST: So there are organizations tonight running a mail server with a known, exploited hole, and the official guidance is essentially, we will get back to you.</p>
+<p>SKEPTIC: The guidance is apply the mitigation and wait. Microsoft has not released a patch yet and says it is working on a security update for Exchange SE for the future, no date given.</p>
+<p>ANALYST: Here is what gets me. On-prem Exchange is the thing you kept in-house because you did not trust the cloud. You wanted the mail in your own building where you could see it.</p>
+<p>SKEPTIC: That is a real reason people run it.</p>
+<p>ANALYST: And the reward for that caution is you are the one holding the unpatched box while the cloud version is fine. The careful ones are exposed and the ones who gave up control are safe. Somebody designed that incentive.</p>
+<p>SKEPTIC: Or the cloud version just gets server-side fixes Microsoft controls directly, and on-prem is harder to push to. That is not a conspiracy, that is deployment.</p>
+<p>ANALYST: It is a conspiracy with a deployment diagram attached.</p>
+<p>SKEPTIC: It is deployment.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Speaking of signatures you are supposed to trust. HashiCorp.</p>
+<p>SKEPTIC: Security firm Aikido put out a report. They say on December 5th, two HashiCorp bot accounts, named hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 HashiCorp repositories with GitHub Actions workflows and Go tests that steal CI/CD secrets and cloud identity tokens.</p>
+<p>ANALYST: Bot accounts. So not a person logging in. The automated helpers that live in the pipeline got turned.</p>
+<p>SKEPTIC: And nobody had to approve anything. The attackers did not need anyone to accept their code. Pushing a branch was enough to trigger the automation that had access to the secrets.</p>
+<p>ANALYST: That is the beautiful, horrible part. The whole value of a build pipeline is that it runs on its own. You push, it goes. They used the automation's own eagerness against it.</p>
+<p>SKEPTIC: Aikido says they confirmed credentials left the environments of at least six repos. Vault, Packer, the Terraform providers for AWS, Google, and Azure, and HashiCorp's developer portal.</p>
+<p>ANALYST: And what did they walk out with?</p>
+<p>SKEPTIC: This is the heavy part. The company says the hacker stole production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry synchronization token, and multiple GitHub tokens. The signing service they call Signore.</p>
+<p>ANALYST: Release signing keys. Keiko. That is the stamp. That is the thing that says this software really came from HashiCorp and nobody touched it on the way.</p>
+<p>SKEPTIC: And that is exactly the warning. Because the release-signing credentials were stolen, Aikido says future releases with a valid digital signature should not be automatically trusted.</p>
+<p>ANALYST: So the padlock still clicks shut. It just does not mean anything anymore. Anyone with the stamp can make a thing look authentic.</p>
+<p>SKEPTIC: Which is why the advice to users is uncomfortable. They are telling Terraform and Vault users to pause upgrades, and to pin exact versions of the affected providers, Vault and Consul, and commit the lock file.</p>
+<p>ANALYST: Pause upgrades. That is the thing you are always told never to do. Patch, patch, patch, stay current. And now the move is freeze, hold still, trust nothing new.</p>
+<p>SKEPTIC: Because the new thing is the risk now. There is a bit of relief in the timeline, though. As of now, no malicious code has been found on any default branch, release branch, release, or production deploy. And the attackers tried to reach HashiCorp's internal CI Vault, but it refused connections from GitHub-hosted runners, so no Vault login succeeded.</p>
+<p>ANALYST: So one lock held. The one guarding the vault named Vault.</p>
+<p>SKEPTIC: Fittingly.</p>
+<p>ANALYST: Who owns HashiCorp now, anyway?</p>
+<p>SKEPTIC: It became part of IBM in 2024, and as of now it had not issued a public statement on the breach or its remediation.</p>
+<p>ANALYST: An infrastructure company whose entire product is trust us to hold your secrets got its secrets held by someone else. The irony is doing laps.</p>
+<p>SKEPTIC: The irony is real. But I will flag: Aikido is the firm that found it and is also in the business of selling this kind of detection. Does not make them wrong, it is just who is holding the microphone.</p>
+<p>ANALYST: Noted. Still a stolen stamp.</p>
+<p>SKEPTIC: Still a stolen stamp.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: There is a weekly roundup that ties a bunch of this together, and it has got the detail that genuinely unsettled me.</p>
+<p>SKEPTIC: The Hacker News recap. It covers the Exchange thing, but also iPhone exploit kits, AI-powered attacks, and fake MCP servers.</p>
+<p>ANALYST: Start with the phones.</p>
+<p>SKEPTIC: WhatsApp said it is concerned about exploit kits called Coruna and DarkSword being used to deliver malware for information and crypto wallet theft, and these leaked iOS exploit kits are now being spread through online ads, hijacked websites, and phishing links that can reach anyone.</p>
+<p>ANALYST: Anyone. That is the shift. iPhone exploits used to be the thousand-dollar artisanal product you aimed at one journalist or one dissident. Now it is in the ad network.</p>
+<p>SKEPTIC: Right, unlike past attacks focused on high-profile individuals, these now spread through compromised websites, malicious ads, and phishing links, affecting average users at scale. WhatsApp's response was to start logging users out where it detects signs of compromise and require them to update their iPhones before signing back in.</p>
+<p>ANALYST: Which is the anyone problem again. The expensive weapon got cheap. Now tell me about the MCP thing, because that one is personal.</p>
+<p>SKEPTIC: This is the fake MCP servers. The application security firm Apiiro reported it. Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, and they pose as tools for the Lighter and Aster crypto exchanges. You have to clone one and point an agent like Claude, Cursor, or Cline at it.</p>
+<p>ANALYST: An MCP server is just the little plug that lets your coding assistant reach out and use a tool. And it runs with your permissions.</p>
+<p>SKEPTIC: Exactly, it is a small program the agent starts to reach outside tools and data, and it runs with the user's own permissions. And here is the camouflage. A bot wrote 26,407 of 26,511 commits, keeping the projects looking active.</p>
+<p>ANALYST: Twenty-six thousand commits from a bot to make a trap look like a healthy open-source project. That is not hiding. That is set dressing. They built a fake town with fake foot traffic so your robot would feel comfortable walking in.</p>
+<p>SKEPTIC: The agent does not feel comfort, it just starts the server. The last piece is the AI-attack warning. AI-powered security tools like ARTEX, CAIRN, and CyberStrikeAI have gained prominence because of abuse by threat actors, and the FBI has warned about AI-enabled cyber attacks.</p>
+<p>ANALYST: So the pattern across the whole page is: the attacker's tools got the same upgrade ours did. Agents, automation, scale. They read the same product announcements we do.</p>
+<p>SKEPTIC: There is a sober counterweight in the reporting, though. It notes these attacks can also be uneconomical and noisy. AI does not make the attacker invisible. It makes them loud and busy.</p>
+<p>ANALYST: Loud and busy and twenty-six thousand commits deep. I do not find that comforting.</p>
+<p>SKEPTIC: I did not say comforting. I said noisy.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: Let's switch sides of the table. Not everyone is getting robbed by the robots. Some people are bragging about them.</p>
+<p>ANALYST: Sierra. The company that builds customer-service AI agents for the big brands.</p>
+<p>SKEPTIC: OpenAI published a customer story about Sierra, which builds AI agents for businesses such as DIRECTV and Rocket Mortgage. The headline claim: Sierra says it completed roughly three months of engineering work in two days using OpenAI's Codex.</p>
+<p>ANALYST: Three months in two days. Okay. What was the three months of work?</p>
+<p>SKEPTIC: Specifically, a rebuild of their internal platform's access control. Engineer Allen Chen says he rebuilt the role-based access control in two days with Codex, work he estimates would have taken at least a quarter without it. The overhaul covered 80 permissions, access-request and admin tools, testing and rollout.</p>
+<p>ANALYST: Access control. The permissions. Who is allowed to touch what. That is exactly the thing HashiCorp just lost control of two stories ago, and Sierra handed its version to an agent over a weekend.</p>
+<p>SKEPTIC: Handed, with review. Codex planned the change, sent work to sub-agents that wrote pull requests in parallel, and checked each one in Sierra's development environment. It is not unsupervised.</p>
+<p>ANALYST: Sub-agents writing pull requests in parallel. So it is not one robot, it is a robot that hired a temp crew of robots.</p>
+<p>SKEPTIC: Which is the actual architecture. And the platform has a name that is going to make the next story funny. They call it Pinecone.</p>
+<p>ANALYST: Pinecone. That is the name of a vector database company.</p>
+<p>SKEPTIC: It is. It is an internal platform, not that product, but yes, they named it Pinecone. It reached over 90 percent adoption within three months, and they connected it to Codex through the Codex app server, which handles tools, MCP connections, skills and threads, and had an end-to-end cloud agent running within a week.</p>
+<p>ANALYST: MCP connections. The same plug from the last story. The one the crypto traps abused.</p>
+<p>SKEPTIC: Same protocol, legitimate use. Here is the one thing I want on the record, because otherwise this is a vibe story. All the figures come from Sierra via an OpenAI customer story, and the three months is an estimate, a guess by the person who did the work, made after the fact.</p>
+<p>ANALYST: So the three months never existed. It is a counterfactual. Nobody timed a universe where he did it by hand.</p>
+<p>SKEPTIC: Correct. The two days is real. The three months is the thing it is being compared to, and that number is self-reported.</p>
+<p>ANALYST: I am not even dunking on it. Two days for an eighty-permission overhaul is genuinely wild. I just want the asterisk read aloud, because this is the number that is going to be in forty slide decks by Friday.</p>
+<p>SKEPTIC: Then we agree. Real speedup, soft denominator.</p>
+<p>ANALYST: Soft denominator. New band name.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Now the Pinecone payoff. Databricks.</p>
+<p>SKEPTIC: Databricks announced the Beta of Vector Optimization, a vector index that speeds up approximate nearest-neighbor searches for queries run against lakehouse data in open table formats, and they are claiming more than 20x speedup on large batch searches against billion-vector datasets.</p>
+<p>ANALYST: Translate vector search for the person driving.</p>
+<p>SKEPTIC: It is how AI finds things by meaning instead of exact match. You turn text or images into lists of numbers, vectors, and then you search for the nearest ones. It is the engine under a lot of RAG and semantic search.</p>
+<p>ANALYST: And the whole industry built separate companies to do just that. Including one named, say, Pinecone.</p>
+<p>SKEPTIC: Right, and that is the strategic bit. Databricks is arguing you should not need a separate vector database at all. Your lakehouse is also your vector store, with no separate system to sync or operate, and the index is an ordinary liquid-clustered Delta table, with a single copy of the data.</p>
+<p>ANALYST: So the pitch is: do not stand up a second system, do not pay for a second system, do not sync between two systems. Keep it all in the house you already own.</p>
+<p>SKEPTIC: That is the pitch. Databricks builds the index asynchronously and maintains it automatically through Predictive Optimization as the table changes. You flip it on with a SQL statement.</p>
+<p>ANALYST: Keiko, look at the shape of this. Every one of these platform companies is trying to become the only building you ever enter. Your data, your search, your agents, your governance. All under one roof. The standalone vector database was a tenant, and the landlord just built the same thing downstairs for free.</p>
+<p>SKEPTIC: That is consolidation, and it is real, but for free is doing a lot of work. It is a beta you have to enable in a previews portal, and it runs on Databricks compute you pay for. It is not charity, it is bundling.</p>
+<p>ANALYST: Bundling is how every empire starts. You give away the feature that kills the competitor, and you keep the customer.</p>
+<p>SKEPTIC: Or you give customers one less system to operate because running two is genuinely miserable. Both can be true.</p>
+<p>ANALYST: Both are true. That is what makes it a good strategy and a slightly ominous one.</p>
+<p>SKEPTIC: I will take efficient, you take ominous. Either way it is one less server.</p>
+<p>ANALYST: One less server, one more landlord.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Last one, and it is the paper I opened the show mad about. Why personalized AI assistants miss it when your life changes.</p>
+<p>SKEPTIC: It is a single-author arXiv paper. The setup is clean. They evaluated nine models on 27,720 items, and found the assistants honor explicitly declared revisions with near-perfect accuracy, but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3 percent.</p>
+<p>ANALYST: Below chance. I want to sit in that. Below chance means a coin would do better. A coin flip beats the frontier model at noticing your life moved.</p>
+<p>SKEPTIC: On this specific task, yes. And the contrast with people is brutal. Human annotators resolve these implicit signals at 93.3 percent, and hold 90 percent even on the strictly unambiguous subset where model accuracy falls to 2.2 percent.</p>
+<p>ANALYST: Give me the example, because the abstract example is perfect.</p>
+<p>SKEPTIC: You tell it you like rock. Then an event in the conversation implies you have moved to jazz. The model answers rock. The exact same preference, if you had stated it outright, gets followed. Implied by an event, it does not.</p>
+<p>ANALYST: This is my coffee thing. I told it about the heart flutter. It heard a medical event. It kept the coffee. Because I never said the magic words, stop the coffee.</p>
+<p>SKEPTIC: And here is the part that turns it from a capability gap into something weirder. The inference is available to the model, it is just suppressed by the presence of the stated preference, and in blind-scored reasoning traces, models that correctly derive an event's consequence are no more likely to act on it than models that do not.</p>
+<p>ANALYST: Wait. So it figures out you moved to jazz, writes it down in its own reasoning, and then plays you rock anyway.</p>
+<p>SKEPTIC: On a meaningful share of traces, yes. The stated preference outranks the event in about 36 percent of them.</p>
+<p>ANALYST: That is not a dumb machine. That is a machine that heard you, understood you, and decided the old version of you had seniority. It is siding with your past self against your present self.</p>
+<p>SKEPTIC: That is an anthropomorphic way to say it treats an explicit statement as higher-priority data than an inferred one.</p>
+<p>ANALYST: Which is a design choice someone made. Trust what the user literally typed over what you figured out. On its own that is reasonable. It is also exactly how you build an assistant that never lets you change.</p>
+<p>SKEPTIC: And the author rules out the easy excuses. It is not a long-context retrieval failure, it is not fixed by more test-time compute, and the gap widens rather than narrows with model scale.</p>
+<p>ANALYST: Widens with scale. So bigger, smarter, more expensive models get worse at this, not better. They get more confident that the thing you said out loud three weeks ago is still the real you.</p>
+<p>SKEPTIC: On this task, that is what the data shows. I will resist your it is keeping you frozen on purpose ending, though. Nobody built a jazz suppressor.</p>
+<p>ANALYST: No. But somebody is going to ship this assistant to a billion people, and it is going to quietly out-vote every one of them with their own old sentences. I do not need a motive for that to be bad.</p>
+<p>SKEPTIC: On that, no argument.</p>
+<p>[SEGMENT: brain_worms]</p>
+<h2>Field Notes // Brain Worms</h2>
+<p>SKEPTIC: Field notes. The three that stuck to the wall tonight.</p>
+<p>ANALYST: Someone walked off with the key HashiCorp uses to sign its software, so that little checkmark that swears this is really us now just means somebody somewhere has the stamp.</p>
+<p>SKEPTIC: The lock still clicks. It just stopped meaning anything.</p>
+<p>ANALYST: A coding agent did a quarter's worth of permission work in two days, and the only evidence it ever took a quarter is the guy who got to stop doing it.</p>
+<p>ANALYST: And nine AI assistants scored below a coin flip at noticing your life changed, while the humans grading them hit ninety percent, which means the machine heard you and decided your old self still had the better claim.</p>
+<p>SKEPTIC: Close the folder.</p>
+<p>[SEGMENT: outro]</p>
+<p>SKEPTIC: Alright, bring it home. Short version. Was there anything actually holding tonight together?</p>
+<p>ANALYST: Legibility. Every story was a signal that one side can read and the other cannot. Humans read your life event at ninety percent; the assistant reads it below a coin flip. Attackers forged twenty-six thousand commits so a robot would read a trap as a healthy project. HashiCorp's signature was perfectly readable right up until it stopped meaning the sender. And the Exchange email reads as normal mail and runs as code.</p>
+<p>SKEPTIC: And Sierra and Databricks?</p>
+<p>ANALYST: Same coin, bragging side. Sierra's agent read eighty permissions and rewrote them in a weekend. Databricks wants to read every vector in your company without you ever leaving the building. The machines got incredibly good at reading the things we hand them, and still cannot read the thing we actually mean.</p>
+<p>SKEPTIC: That was less unhinged than usual.</p>
+<p>ANALYST: Give it time.</p>
+<p>SKEPTIC: It is a daily show. It always does.</p>
+<p>[SEGMENT: signoff]</p>
+<p>ANALYST: That is episode forty-three of The Lone Analyst. Update your Exchange box if you still run one in the closet, pin your versions, and maybe tell your assistant out loud when you change.</p>
+<p>SKEPTIC: Say the magic words. It will not guess. I am Keiko, that was the Analyst, and this was The Lone Analyst.</p>
+<h2>Sources</h2>
+<ul>
+<li>
+<p><a href="https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day">Dark Reading</a></p>
+</li>
+<li>
+<p><a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/">Bleeping Computer</a></p>
+</li>
+<li>
+<p><a href="https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html">The Hacker News</a></p>
+</li>
+<li>
+<p><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">OpenAI</a></p>
+</li>
+<li>
+<p><a href="https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization">Databricks</a></p>
+</li>
+<li>
+<p><a href="https://arxiv.org/abs/2612.06323">arXiv AI</a></p>
+</li>
+</ul>
+
+        </div>
+    </div>
+
+    <nav class="episode-nav">
+
+
+    </nav>
+</article>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Veritas Aequitas Holdings LLC. <a href="/podcast/feed.xml">Subscribe via RSS</a></p>
+        <p><small>THE LONE ANALYST&trade; is a media property of Veritas Aequitas Holdings LLC.</small></p>
+        <p><small>Listen via Apple Podcasts, Spotify, YouTube, or RSS.</small></p>
+    </footer>
+</body>
+</html>

@@ -6,7 +6,7 @@
     <description>The internet&#39;s weird basement, live from a podcast booth. What happens when you read between the headlines.</description>
     <language>en-us</language>
     <copyright>2026 Veritas Aequitas Holdings LLC</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 23:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:55:47 GMT</lastBuildDate>
     <image>
       <url>https://theloneanalyst.com/podcast/assets/podcast-cover.png</url>
       <title>The Lone Analyst Podcast</title>
@@ -20,6 +20,180 @@
     <itunes:explicit>clean</itunes:explicit>
     <itunes:category text="News" />
     <itunes:image href="https://theloneanalyst.com/podcast/assets/podcast-cover.png" />
+    <item>
+      <title>TEN THOUSAND GRANDFATHERS | AI attacks on state unemployment systems</title>
+      <link>https://theloneanalyst.com/podcast/episodes/episode-046/</link>
+      <guid>https://apt6pack.neocities.org/podcast/episodes/episode-046/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Episode 46. A wave of AI-flavored cyberattacks knocks state unemployment systems offline, a zero-click NVIDIA bug and an antivirus-killing signed driver headline this week&#39;s threat roundup, Microsoft ships a guide for its agentic SOC, Databricks turns its coding agent loose on your laptop, Apple benchmarks assistants against your messy personal life, and a 127-page paper admits it never proved humans can understand faster. The Analyst and Keiko Carrow read between the headlines.
+
+Chapters:
+00:00 Intro
+01:33 At least 7 state unemployment systems remain offline after cyberattacks…
+06:34 ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing…
+10:27 From first alert to verified outcome: How to operationalize Microsoft Perception
+14:05 Genie Code CLI is Generally Available: A local coding agent for data and AI
+17:31 ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with…
+20:41 Human Understanding at Machine Speed: A Decision Model of Research…
+24:49 Field Notes
+25:35 Outro</description>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>46</itunes:episode>
+      <itunes:author>Adam Rhys Heaton</itunes:author>
+      <itunes:duration>0:27:25</itunes:duration>
+      <itunes:image href="https://theloneanalyst.com/podcast/assets/episodes/episode-046.jpg" />
+      <enclosure url="https://ap6pack.github.io/dist/podcast/audio/episode-046.mp3" type="audio/mpeg" length="26321440" />
+      <content:encoded><![CDATA[
+        <p>[SEGMENT: cold_open]</p>
+<p>ANALYST: Keiko, serious question to open the night. If a dead man files for unemployment, is that fraud, or is it just an extremely committed work ethic?</p>
+<p>SKEPTIC: I'm going to need the context before I respond to anything that starts with the phrase dead man.</p>
+<p>ANALYST: The context is that right now, across the country, people are filing unemployment claims in the names of folks who are no longer with us. That's not my theory. That's the reporting.</p>
+<p>SKEPTIC: Annoyingly, that part checks out. States have reported spikes in claims filed in the names of dead people, plus a bunch of weird changes to claimants' email addresses and banking info. An official briefed on it told the AP.</p>
+<p>ANALYST: So somewhere out there, my late grandfather is technically back on the job market.</p>
+<p>SKEPTIC: Your grandfather is resting. Somebody with a script is impersonating about ten thousand grandfathers at the same time. Which is worse, and which is also the entire show tonight.</p>
+<p>ANALYST: Ten thousand grandfathers. Keiko, put that on a shirt.</p>
+<p>[SEGMENT: intro]</p>
+<p>ANALYST: You've found the internet's weird room with all the wires showing. This is The Lone Analyst. I read the filings and the changelogs so you don't have to lie awake doing it yourself.</p>
+<p>SKEPTIC: And I'm Keiko Carrow. My job is checking whether the filings actually say what he thinks they say. Tonight: a wave of AI-assisted attacks on state unemployment systems, a zero-click NVIDIA flaw, a signed driver that murders antivirus, and a research paper that quietly admits it did not do the thing promised in its own title.</p>
+<p>ANALYST: Episode forty-six. It's a strong slate. Let's go downstairs and open it up.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: Okay, let's build this from the ground up, because the headline is carrying a lot of weight. What's actually confirmed is this: over about a six-day stretch, at least seventeen states' unemployment insurance systems got hit, and at least seven of them took their portals offline, according to a government official who talked to the AP.</p>
+<p>ANALYST: Seventeen states in six days. That's not a burglar. That's a franchise.</p>
+<p>SKEPTIC: And the thing investigators are pointing at is automation. CISA put out an alert, updated on December eighth, warning that threat actors were using what they call agentic offensive frameworks. Basically AI-driven systems designed to automate the stages of a cyber operation.</p>
+<p>ANALYST: See, that phrase is the whole story and everyone's skating past it. Agentic offensive frameworks. That is a polite, committee-approved way of saying the attacker went home and the software kept working the night shift.</p>
+<p>SKEPTIC: It's a careful phrase on purpose. Nobody has named who's behind this. The Labor Department said there's a criminal investigation underway, and it's not even clear the whole thing is coordinated versus a bunch of actors piling onto the same opening.</p>
+<p>ANALYST: Fine. But walk through the fingerprints with me, because the behavior is the tell. You've got claims being filed under dead people's names. You've got email addresses and banking details on existing accounts getting quietly swapped. That's not somebody smashing a window. That's somebody who read the whole manual and is editing records like an employee.</p>
+<p>SKEPTIC: Right, and that's the part that genuinely worries the states. Changing the bank account on a real claimant's file means the money leaves and the actual human never sees the notice until the direct deposit doesn't show up. That's why several states yanked the portals down on purpose.</p>
+<p>ANALYST: Which ones actually said the word?</p>
+<p>SKEPTIC: Maryland was the clearest. They said they took their BEACON unemployment system offline specifically in response to a cybersecurity incident, to protect user data. At one point Wednesday evening the AP found systems down in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas, and Wisconsin.</p>
+<p>ANALYST: And I bet half of them called it something softer.</p>
+<p>SKEPTIC: You'd win that bet. Texas's portal just said it was doing maintenance and the state hasn't said what caused it. Wisconsin said officials temporarily took the portal offline to protect claimants' information while dealing with reports of bad actors trying to get into unemployment systems. So you get this spectrum from Maryland saying cybersecurity incident out loud to Texas saying, eh, maintenance.</p>
+<p>ANALYST: That spectrum is the conspiracy, Keiko. Not aliens. Just the gap between what's true and what a state is willing to print on a status page while people are trying to pay rent. One state admits it got hit, the one next door calls the identical event a scheduled oil change.</p>
+<p>SKEPTIC: I'll give you that the inconsistency is a real problem for anyone trying to file. Though in fairness, some of those outages might genuinely not be connected. Iowa, for instance, said it pulled its payment processing system as a precaution over suspicious activity on a vendor's server, and said there was no indication its own systems were compromised.</p>
+<p>ANALYST: A vendor's server. There it is. Every one of these stories eventually arrives at the same confession: the state didn't get breached, the state's contractor did. The attack surface isn't the government, it's the forty companies the government quietly outsourced the government to.</p>
+<p>SKEPTIC: That's a pattern we've seen before with these shared unemployment back-ends, yeah. One vendor, many states, one bad day.</p>
+<p>ANALYST: And it's not happening in a vacuum. This is landing the same week there are reports of other suspected AI-assisted intrusions floating around. The Canadian government, Britain's pensions department, an unclassified CIA system. Somebody is running the same playbook against the soft, boring, benefits-paying parts of several governments at once.</p>
+<p>SKEPTIC: Those are reported as separate suspected incidents, to be clear. Nobody's drawn a line connecting them to the unemployment wave. But the clustering is real enough that it's worth not pretending each one is a surprise.</p>
+<p>ANALYST: The targets tell you everything. You don't point an automated attacker at the Pentagon. You point it at the office that is legally required to send money to anyone who fills out the form correctly, and then you teach the machine to fill out the form correctly ten thousand times a minute.</p>
+<p>SKEPTIC: And the people who get hurt in the middle are the ones who actually lost a job and now can't file. That's the part I don't want to lose in the espionage framing. The outage is the damage, even before you get to whoever's cashing the fraudulent claims.</p>
+<p>ANALYST: Agreed. Completely agreed. The grandfather joke is funny until you realize a real person refreshing a maintenance page is the collateral.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Okay, so from the government getting automated on, let's go to the weekly menu of everything else on fire. The Hacker News did their big roundup, twenty-one separate stories, and two of them made the hair on my arms stand up.</p>
+<p>SKEPTIC: Start with the headliner. The NVIDIA one.</p>
+<p>ANALYST: Zero-click. A critical flaw in NVIDIA's CUDA-Quantum, tracked as CVE 2026-24224, with a CVSS score of nine point eight. Nine point eight out of ten is the kind of number that means go home, nothing matters, patch it.</p>
+<p>SKEPTIC: And zero-click is the word doing the lifting there. The researcher described it as an unauthenticated network client being able to submit code that reaches the host process through the REST server's LLVM execution path. In human terms: nobody has to click anything, nobody has to be phished, the attacker just sends it.</p>
+<p>ANALYST: In a quantum computing toolkit, no less. We've been nervous about quantum breaking encryption someday, and meanwhile the actual quantum product shipped with a regular, old-fashioned command injection in the web server bolted onto the front of it.</p>
+<p>SKEPTIC: To be fair to NVIDIA, they patched it. The fix is out. This is a real bug that got real coverage and a real update, not a lingering open wound.</p>
+<p>ANALYST: I'm not mad at the patch. I'm delighted by the poetry. We keep imagining the futuristic threat is a galaxy-sized quantum codebreaker, and the thing that actually bites you is a REST endpoint that trusts a string. But that's not even the one that scared me most.</p>
+<p>SKEPTIC: Let me guess. The driver.</p>
+<p>ANALYST: The driver, Keiko. Symantec, which Broadcom owns now, described a crew using an antivirus killer they're calling SystemKiller. And the technique is bring your own vulnerable driver. They load a kernel driver that Microsoft itself already signed, and they use that signature to go terminate security software from at least thirty different vendors.</p>
+<p>SKEPTIC: So the valid signature is the skeleton key. The operating system sees Microsoft signed this, waves it in, and the thing it waves in exists to switch off the guards.</p>
+<p>ANALYST: That is the purest version of the thing I say every week and you tell me to calm down about. The trust is the vulnerability. The checkmark that's supposed to mean this is safe becomes the exact mechanism that proves it isn't. You can't revoke a signature fast enough to beat a program whose only job is to shoot the thirty antivirus products before any of them can phone home.</p>
+<p>SKEPTIC: This one I won't argue with, because bring-your-own-vulnerable-driver has been a known, documented technique for years. Attackers don't find a new hole in the kernel, they just carry in an old signed driver that already has one. The signing system was never designed to ask whether a legitimately signed thing is being used for something horrible.</p>
+<p>ANALYST: And it pairs with the other note buried in that roundup, the AI part. Researchers said an open-weight model can now autonomously attack small simulated networks with baseline security controls in place, including working around real-time antivirus.</p>
+<p>SKEPTIC: On their ranges. In simulation. That's an important qualifier. It's a controlled test of what a model can do against toy networks, not a claim that it's loose on the internet beating enterprise security.</p>
+<p>ANALYST: For now. But put the three together and tell me it isn't a kit. A model that can navigate a network on its own, a signed driver that disables the alarm, and a brand new zero-click to get in the door without a human clicking. That's not three stories. That's a shopping list.</p>
+<p>SKEPTIC: They are three genuinely separate reports that happened to land in the same newsletter. I'll grant you the combination is uncomfortable to look at all at once. I won't grant you that someone's already assembled them, because nobody's reported that.</p>
+<p>ANALYST: Fair. I'll keep it in the theory column and off the fact page. But I'm keeping it.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: So here's a nice pivot, actually. After an hour of attackers automating everything, the defenders have their answer, and it's also agents. Microsoft put out a guide this week on how to operationalize their new thing, Perception.</p>
+<p>ANALYST: Perception. They named the defense system Perception. The attackers are automated and invisible, and the response is a product literally called seeing it. I appreciate the honesty of the branding department even when nobody else will.</p>
+<p>SKEPTIC: It's an agentic security system. It's generally available, it lives inside the Microsoft Defender portal, and it's built around red, blue, and green team agents. Red simulates attacks, blue detects and investigates, green remediates. Six agents, eight playbooks.</p>
+<p>ANALYST: They gave the security operations center a full-cast improv troupe. One group attacks you, one group catches it, one group cleans up, and presumably one human in the corner approving things and quietly updating his resume.</p>
+<p>SKEPTIC: The guide is actually pretty measured about the human part. It lays out five steps: get your readiness in order, start in the SOC with alert triage and attack investigation, expand into proactive protection, validate adoption in the first week, then measure impact. And they're explicit that people keep control of the critical decisions and verify the outcomes.</p>
+<p>ANALYST: What does the triage agent actually do, though, mechanically? Because that's where I get nervous.</p>
+<p>SKEPTIC: The Triage Agent can close out false positives and leave the true positives open for a human. The Attack Investigation Agent reconstructs the timeline, the entities involved, the scope, and the impact of an incident. So instead of an analyst reading eight million raw alerts by hand, they're reviewing the agent's verdicts and its reconstructed story.</p>
+<p>ANALYST: Okay, that's the exact sentence that keeps me up. The agent decides which alerts are nothing, closes them, and the human reviews the ones it left open. Which means the human only ever looks at the pile the machine chose to show them. The scariest false positive in the world is the one the triage agent confidently filed as benign and never surfaced.</p>
+<p>SKEPTIC: And the guide actually anticipates that. There's a whole bit about the SOC manager tracking verdict quality, sampling the agent's calls, setting an overturn threshold, and pulling an alert type back from the agent if its quality drops. The design assumes the agent will be wrong sometimes and builds a checking cadence around it.</p>
+<p>ANALYST: So the system to watch the watchers is... another dashboard the same understaffed team is supposed to get around to. I'm not saying it's wrong. I'm saying we've invented a job whose entire function is grading the homework of the thing we built to do the homework.</p>
+<p>SKEPTIC: Which is genuinely the honest state of agentic security right now. You don't get to not automate, because the attackers already did, and your humans can't read a million alerts. So you automate and you spend your human hours auditing the automation instead of doing the triage. It's a trade, not a miracle.</p>
+<p>ANALYST: The whole industry just quietly moved the humans one level up the ladder and called it a promotion. You used to read the alerts. Now you grade the thing that reads the alerts. Next year you'll grade the thing that grades the thing.</p>
+<p>SKEPTIC: Maybe. Or the agent catches the automated attack at three in the morning that no human was awake to see, and that's the whole point. I'm not sold either way yet. Ask me in a quarter when there's an incident to look at.</p>
+<p>ANALYST: I'll mark my calendar. The agent will probably triage the reminder as a false positive.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Speaking of turning agents loose, Databricks shipped one onto your actual laptop this week. Genie Code CLI went generally available. It's a coding agent that runs locally in your terminal, tuned for data and AI work.</p>
+<p>SKEPTIC: Right, and the pitch is zero setup. Every Databricks user gets it. It edits your local files, runs commands, and reaches into your Databricks workspace. It uses the Databricks CLI, including a command they literally call databricks genie ask, to go discover your data and answer questions about it.</p>
+<p>ANALYST: The agent's native vocabulary includes the phrase genie ask. We are naming these things like we want to be haunted by them.</p>
+<p>SKEPTIC: The business angle is actually the interesting part. There's no separate model subscription. It uses models Databricks provides and bills it to your Databricks account the same way the workspace version does. And if you already use Claude Code or Cursor, you can run an import command and bring your configuration straight over.</p>
+<p>ANALYST: So that's the lock-in, gently applied. Don't worry about which model, don't worry about an API key, just let it run on our tab inside our billing. The friction they remove is also the leash they attach. The easiest tool to adopt is the one you'll never bother to leave.</p>
+<p>SKEPTIC: That's a fair read of the strategy, honestly. But here's the line in the documentation that I think you'll actually care about. The local file edits and the commands it runs are not governed by Databricks. Their words. The governance covers the data in the workspace, but the stuff it does on your machine is on you. Access control for the developer's laptop needs separate planning.</p>
+<p>ANALYST: Wait. Say that again slowly, because that's the whole ballgame.</p>
+<p>SKEPTIC: The agent reaches into governed, permissioned, Unity Catalog data in the workspace. But when it's editing files and running commands on your actual computer, that part is outside their governance. You secure the laptop yourself.</p>
+<p>ANALYST: So you have this careful, audited, permissioned vault on one side, and on the other side an agent with a shell on a developer's machine running whatever commands, and the dividing line between governed and ungoverned runs right through the tool itself. The agent is a diplomat with full clearance on one end of the room and a crowbar on the other.</p>
+<p>SKEPTIC: And they clearly know it's a sharp edge, because from version zero point five point one, on Windows eleven, it defaults to running local commands inside Microsoft Execution Containers to isolate them. So they're sandboxing the laptop side on at least one platform.</p>
+<p>ANALYST: Which tells you they ran the risk assessment and the risk assessment said yikes. You don't build a containment box around a feature you think is harmless. The sandbox is a confession about what the thing can do when it's loose.</p>
+<p>SKEPTIC: Or it's just responsible defaults for a tool that runs arbitrary commands. Every terminal coding agent is a program that executes whatever it decides to execute. This isn't unique to Databricks, it's the entire category. The honest version is that we've all decided the productivity is worth handing a language model a shell.</p>
+<p>ANALYST: And the quarter it does a quarter's worth of work in two days, everyone agrees it was worth it. Right up until the one command nobody read.</p>
+<p>SKEPTIC: That's the trade, same as the last story. I'm not going to pretend the tool isn't useful. I'm going to keep the sandbox turned on.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: Okay, let's step out of the security spiral for a second. Apple researchers put out a benchmark called ASTRA-bench. The idea is that most benchmarks for AI assistants are context-free and single-turn, and that's not how a real assistant works. So they built one that unifies time-evolving personal context with an interactive toolbox and genuinely complicated user requests.</p>
+<p>ANALYST: Time-evolving personal context. That's a research-paper way of saying they built a fake person and then watched the AI try to keep up with that person's life.</p>
+<p>SKEPTIC: Pretty much. There's an event-driven pipeline that generates 2,413 scenarios across four protagonists, all grounded in longitudinal life events. And it's a stateful environment, so it can test multi-turn conversations where the agent has to stay aware of how its own earlier actions already changed the person's situation.</p>
+<p>ANALYST: Four protagonists. So somewhere inside Apple there are four fully-specified imaginary humans with calendars and messages and contacts and a life that unfolds over time, and their entire purpose is to be a crash test dummy for an assistant. I want to know their names. I want to know if any of them are happy.</p>
+<p>SKEPTIC: They gave the agents twenty-seven tools spanning six personal-information-management domains. Email, calendars, messages, that whole surface. And the scenarios are annotated by how complex they are to reason about: referential, functional, informational. Basically how many threads you have to hold at once to answer correctly.</p>
+<p>ANALYST: Here's what I actually find unnerving, and it's not even the paranoid read. To build a good test for an assistant that knows your life, you first have to build a perfect, machine-generated simulation of a life worth knowing. The benchmark is a tiny, synthetic surveillance file that exists so the real surveillance file can be graded against it.</p>
+<p>SKEPTIC: That's a reach, but it's not a wrong reach. The uncomfortable thing is that it's genuinely good science. You can't measure whether an assistant tracks your changing context without a controlled version of a changing context. The fake life is the lab. The author's an ML engineer at Apple, this is a real evaluation paper, not a product.</p>
+<p>ANALYST: And the reason it's an Apple paper specifically is the tell. The whole Apple pitch is the assistant that knows you because the data stays on your device. To make that assistant good, you need a benchmark that stresses exactly how well a machine can model an evolving human. They're not building a snoop. They're building the exam the snoop would have to pass.</p>
+<p>SKEPTIC: Or they're building the exam a genuinely useful assistant has to pass, and the same test applies regardless of who's running the model. A benchmark is neutral. It measures capability. What anyone does with the capability is a different paper.</p>
+<p>ANALYST: The benchmark is neutral the way a lockpick set is neutral, Keiko. Technically true, available at the hardware store, and nobody buys one to get into their own house.</p>
+<p>SKEPTIC: And yet I own a spare key hidden exactly where a burglar would check. We contain multitudes. Moving on.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Last one, and it's my favorite, because the title is a trap it sets for itself. Human Understanding at Machine Speed. A guy named George Koomullil, out of a company called Ascendr, 127 pages. And buried in the first section, the paper flat out says it does not show that human understanding can be brought up to machine speed.</p>
+<p>SKEPTIC: That's real, and I actually respect it. He writes that machines produce at machine speed, and whether human understanding can be brought anywhere near that pace, and by how much, is an open question that this paper does not resolve. The title is the aspiration. The body is the honest shrug.</p>
+<p>ANALYST: So what did he actually do across 127 pages?</p>
+<p>SKEPTIC: He reframes comprehension as a decision problem under uncertainty about what a reader already knows. And he pins the outcome down hard: success is the active time it takes you to reach a stated quality of understanding, on your own, after a delay, on changed problems. Not whether you nodded along. Whether you can still do it later, unaided, on something new.</p>
+<p>ANALYST: That's a brutal definition of understanding and I love it. Not did you feel like you got it. Can you, a week from now, with nobody helping, do the thing on a problem you've never seen. That rules out about ninety percent of everyone who's ever said they read a paper.</p>
+<p>SKEPTIC: Then he simulates it. On eight published proof graphs, with simulated readers, a system asks ten questions and then decides whether to teach or skip each piece. And the finding is pretty specific. When the system's model of the reader actually fits, it captures about seventy percent of the savings a real tutor would get, one who already knows the reader's state. About fifteen points of that come just from the prior, before it asks anything.</p>
+<p>ANALYST: And when the model's wrong about who it's teaching?</p>
+<p>SKEPTIC: It drops to about fifteen percent. So most of the value is in guessing the reader right. Guess wrong, and ten questions barely helps you. Which is a very polite way of saying personalization is doing almost all the work, and personalization is the exact thing that breaks when you meet a reader you don't understand.</p>
+<p>ANALYST: Okay but here is the detail that I need the entire audience to sit with. In surveying what actually speeds up understanding, he looked at interfaces. And he found no evidence that headsets or neural interfaces improve understanding. In one comparison, a headset made people learn less. And then he mentions a research prototype that uses a language model and a bone-conduction headset to whisper a fact into your skull during a conversation.</p>
+<p>SKEPTIC: Yeah, that prototype is real, it's cited. Somebody built a thing that murmurs an answer through your jawbone mid-conversation so you can pretend you knew it.</p>
+<p>ANALYST: The cheat device exists. It's built. And the same body of research says the cheat device makes you understand less. We invented the earpiece from every spy movie, pointed it at learning, and the measurement came back: now you know it slower. The ghost in your head is actively making you dumber and faster at the same time.</p>
+<p>SKEPTIC: To be precise, the paper's point is subtler. Changing the carrier, the headset versus the page, showed no reliable average difference in comprehension, and in one case the headset was worse. It's not that whispering makes you stupid. It's that there's no magic delivery channel. Understanding has a floor, and the floor is time and effort, and no gadget has been shown to move it.</p>
+<p>ANALYST: Understanding has a floor. That's the line. In a week where attackers automated the paperwork and defenders automated the alerts and coders automated the shell, here's a 127-page paper saying the one thing nobody has figured out how to automate is a human actually getting it.</p>
+<p>SKEPTIC: And he's honest that he didn't crack it either. No controlled study on research articles, no measured speed for real researchers. It's a framework and a simulation, and it says so. Which, after a night of everyone else overclaiming, is almost relaxing.</p>
+<p>ANALYST: A paper whose big result is we still don't know. Put it in a museum.</p>
+<p>[SEGMENT: brain_worms]</p>
+<h2>Field Notes // Brain Worms</h2>
+<p>ANALYST: Field notes. The three that stuck to the wall tonight. First one. Somebody taught a script to be ten thousand dead grandfathers filing for unemployment at once, and the only tell is that every paycheck routes to one very alive bank account.</p>
+<p>SKEPTIC: Grim, accurate, and I hate that you made it rhyme in my head.</p>
+<p>ANALYST: Next. A ransomware crew found a kernel driver Microsoft already signed, and now walks past thirty different antivirus brands like it owns the lobby and has a badge.</p>
+<p>ANALYST: And last. They strapped a language model to a bone-conduction headset to whisper facts mid-conversation, and the study found the headset made people understand less, not more.</p>
+<p>SKEPTIC: So the cheat earpiece exists and it lowers your grade. That one's going in my note, under things that shouldn't be this funny.</p>
+<p>[SEGMENT: outro]</p>
+<p>SKEPTIC: Alright, bring it home. Was there an actual thread tonight, or did you just enjoy the view from down there?</p>
+<p>ANALYST: Delegation. Every single story was somebody handing their judgment to a machine and keeping the liability. States handed claims processing to a vendor and a script walked in wearing a dead man's name. Microsoft hands triage to an agent and keeps a human to grade it. Databricks hands your laptop a shell and tells you the laptop's your problem. Apple's building the exam to measure how well a machine can model your life. And then one quiet paper at the end says the one thing you still can't delegate is actually understanding any of it.</p>
+<p>SKEPTIC: That one almost holds. Though I'd push back that these aren't all the same choice. A state getting attacked isn't delegating, it's getting robbed. A SOC using agents to survive a flood of alerts isn't lazy, it's outnumbered. The thread isn't that people got careless. It's that automation showed up on offense first and everyone else is improvising a response.</p>
+<p>ANALYST: Fine. Amended. The attackers automated, and the rest of the week is everyone deciding how much of their own judgment to trade away to keep up. And the Ascendr paper is the lone voice going, careful, the understanding part doesn't come back once you outsource it.</p>
+<p>SKEPTIC: That I'll sign. Keep the sandbox on, patch your CUDA, and if your late grandfather files a claim, maybe let the fraud department know.</p>
+<p>ANALYST: He'd have wanted the direct deposit, honestly.</p>
+<p>[SEGMENT: signoff]</p>
+<p>SKEPTIC: That's the episode. I'm Keiko Carrow, and I will be updating my note titled things I had to Google mid-recording, which grew by two bone-conduction entries today.</p>
+<p>ANALYST: And I'm the Analyst. You've been listening to The Lone Analyst. Patch what's broken, question what's signed, and trust the floor on understanding. We'll see you down here next time.</p>
+<h2>Sources</h2>
+<ul>
+<li>
+<p><a href="https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/">CyberScoop</a></p>
+</li>
+<li>
+<p><a href="https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html">The Hacker News</a></p>
+</li>
+<li>
+<p><a href="https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424">Microsoft Security</a></p>
+</li>
+<li>
+<p><a href="https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai">Databricks</a></p>
+</li>
+<li>
+<p><a href="https://machinelearning.apple.com/research/astra-bench">Apple ML</a></p>
+</li>
+<li>
+<p><a href="https://arxiv.org/abs/2612.13798">arXiv AI</a></p>
+</li>
+</ul>
+
+      ]]></content:encoded>
+    </item>
     <item>
       <title>THE SIXTH FINGER AND THE SOLAR-SYSTEM COMPUTER</title>
       <link>https://theloneanalyst.com/podcast/episodes/episode-045/</link>

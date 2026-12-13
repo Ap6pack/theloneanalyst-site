@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THEY DECOMPILED A MILLION APPS | AI reverse-engineering of banking apps - The Lone Analyst Podcast</title>
+    <meta name="description" content="Episode 49. The Analyst and Keiko Carrow read between the headlines on a day the machines learned to read everything: Digital.ai&#39;s claim that 91% of monitored banking apps got attacked in 2026, a crypto address-poisoning scam that quietly moved at least 89 million USDT, GitHub finally hardening the pull_request_target trigger, Apple arguing AI agents need persistent awareness instead of just external memory, Databricks shipping a small enterprise search model, and Ai2 and Google Cloud pretraining the next Olmo on 3,072 TPU v4 chips. Facts are sourced; the conspiracy framing is strictly the Analyst&#39;s.">
+    <link rel="canonical" href="https://theloneanalyst.com/podcast/episodes/episode-049/">
+    <link rel="stylesheet" href="/podcast/assets/style.css">
+    <link rel="alternate" type="application/rss+xml" title="The Lone Analyst Podcast" href="/podcast/feed.xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Lone Analyst Podcast">
+    <meta property="og:title" content="THEY DECOMPILED A MILLION APPS | AI reverse-engineering of banking apps - The Lone Analyst Podcast">
+    <meta property="og:description" content="Episode 49. The Analyst and Keiko Carrow read between the headlines on a day the machines learned to read everything: Digital.ai&#39;s claim that 91% of monitored banking apps got attacked in 2026, a crypto address-poisoning scam that quietly moved at least 89 million USDT, GitHub finally hardening the pull_request_target trigger, Apple arguing AI agents need persistent awareness instead of just external memory, Databricks shipping a small enterprise search model, and Ai2 and Google Cloud pretraining the next Olmo on 3,072 TPU v4 chips. Facts are sourced; the conspiracy framing is strictly the Analyst&#39;s.">
+    <meta property="og:url" content="https://theloneanalyst.com/podcast/episodes/episode-049/">
+    <meta property="og:image" content="https://theloneanalyst.com/podcast/assets/episodes/episode-049.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="THEY DECOMPILED A MILLION APPS | AI reverse-engineering of banking apps - The Lone Analyst Podcast">
+    <meta name="twitter:description" content="Episode 49. The Analyst and Keiko Carrow read between the headlines on a day the machines learned to read everything: Digital.ai&#39;s claim that 91% of monitored banking apps got attacked in 2026, a crypto address-poisoning scam that quietly moved at least 89 million USDT, GitHub finally hardening the pull_request_target trigger, Apple arguing AI agents need persistent awareness instead of just external memory, Databricks shipping a small enterprise search model, and Ai2 and Google Cloud pretraining the next Olmo on 3,072 TPU v4 chips. Facts are sourced; the conspiracy framing is strictly the Analyst&#39;s.">
+    <meta name="twitter:image" content="https://theloneanalyst.com/podcast/assets/episodes/episode-049.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PodcastSeries",
+      "name": "The Lone Analyst Podcast",
+      "description": "The internet's weird basement, live from a podcast booth. What happens when you read between the headlines.",
+      "url": "https://theloneanalyst.com/podcast/",
+      "image": "https://theloneanalyst.com/podcast/assets/podcast-cover.png",
+      "webFeed": "https://theloneanalyst.com/podcast/feed.xml",
+      "inLanguage": "en-us",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Rhys Heaton"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Veritas Aequitas Holdings LLC",
+        "brand": {
+          "@type": "Brand",
+          "name": "The Lone Analyst",
+          "alternateName": "The Lone Analyst™",
+          "slogan": "Most people read the news. I read what's between it.",
+          "sameAs": [
+            "https://x.com/TheLoneAnalyst",
+            "https://www.instagram.com/the.lone.analyst/",
+            "https://www.tiktok.com/@the.lone.analyst"
+          ]
+        }
+      },
+      "copyrightHolder": {
+        "@type": "Organization",
+        "name": "Veritas Aequitas Holdings LLC"
+      },
+      "sameAs": [
+        "https://www.youtube.com/playlist?list=PLTbw5uaEVP70",
+        "https://open.spotify.com/show/4lpVtQb18ONBPjEuBzeIle",
+        "https://podcasts.apple.com/us/podcast/the-lone-analyst-podcast/id6811771757"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="site-title"><a href="/podcast/">The Lone Analyst Podcast</a></h1>
+                <ul class="nav-links">
+                    <li><a href="/podcast/">Home</a></li>
+                    <li><a href="/podcast/episodes/">Episodes</a></li>
+                    <li><a href="https://theloneanalyst.com/digest/">Newsletter</a></li>
+                    <li><a href="/podcast/about/">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <img src="/podcast/assets/podcast-banner.png" alt="The Lone Analyst Podcast" class="hero-banner">
+
+    <main class="container">
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "THEY DECOMPILED A MILLION APPS | AI reverse-engineering of banking apps",
+  "description": "Episode 49. The Analyst and Keiko Carrow read between the headlines on a day the machines learned to read everything: Digital.ai's claim that 91% of monitored banking apps got attacked in 2026, a crypto address-poisoning scam that quietly moved at least 89 million USDT, GitHub finally hardening the pull_request_target trigger, Apple arguing AI agents need persistent awareness instead of just external memory, Databricks shipping a small enterprise search model, and Ai2 and Google Cloud pretraining the next Olmo on 3,072 TPU v4 chips. Facts are sourced; the conspiracy framing is strictly the Analyst's.",
+  "datePublished": "2026-12-13",
+  "episodeNumber": 49,
+  "url": "https://theloneanalyst.com/podcast/episodes/episode-049/",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "contentUrl": "https://ap6pack.github.io/dist/podcast/audio/episode-049.mp3"
+  },
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "The Lone Analyst Podcast",
+    "url": "https://theloneanalyst.com/podcast/"
+  }
+}
+</script>
+
+<article class="episode">
+    <header class="episode-header">
+        <h1>THEY DECOMPILED A MILLION APPS</h1>
+        <p class="episode-subject">AI reverse-engineering of banking apps</p>
+        <div class="episode-meta">
+            <span class="episode-date">December 13, 2026</span>
+            <span class="episode-number">Episode 49</span>
+        </div>
+    </header>
+
+    <div class="episode-content">
+
+        <div class="audio-player">
+            <audio controls>
+                <source src="https://ap6pack.github.io/dist/podcast/audio/episode-049.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p class="duration">Duration: 24 minutes</p>
+            <p class="captions"><a href="/podcast/assets/captions/episode-049.srt" download>Captions (SRT)</a></p>
+        </div>
+
+
+        <div class="episode-body">
+            <p>[SEGMENT: cold_open]</p>
+<p>ANALYST: Keiko, I typed out a crypto address by hand tonight. All of it. Out loud. Twice.</p>
+<p>SKEPTIC: Why would you do that. Why would any living person do that.</p>
+<p>ANALYST: Because the thing everybody actually does, which is copy the address from their own transaction history, is now one of the fastest ways to lose money that exists.</p>
+<p>SKEPTIC: You read one blog post and reorganized your entire relationship with the keyboard.</p>
+<p>ANALYST: I read a number, Keiko. Eighty-nine million dollars. We'll get to it, but I needed you to see me take it seriously first.</p>
+<p>SKEPTIC: I see you taking it seriously. I also see an index card with characters on it.</p>
+<p>ANALYST: It's not laminated. Lamination reflects. That's how they read it off the webcam.</p>
+<p>[SEGMENT: intro]</p>
+<p>SKEPTIC: You're listening to The Lone Analyst. Episode forty-nine. I'm Keiko Carrow, and my job tonight is mostly checking whether the scary number was actually a number.</p>
+<p>ANALYST: And I'm the Analyst. Six stories, and I'll tell you the shape of the night right now. Every single one is a machine that learned to read something it was never supposed to get its eyes on.</p>
+<p>SKEPTIC: You picked a theme before we hit record again.</p>
+<p>ANALYST: The theme picked me. I'm a passenger. Let's drive.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Start with the one that'll follow you into the shower. There's a report out this week from a company called Digital.ai, and their headline figure is that ninety-one percent of the financial apps they monitor logged at least one attack this year.</p>
+<p>SKEPTIC: Okay, and I want to put a frame around that before you sprint with it. That's ninety-one percent of the apps Digital.ai itself protects, over a single month of telemetry, and the piece was written by someone who works there. It's their customer base, not every banking app on earth.</p>
+<p>ANALYST: Noted, and that's fair. But even inside their own data the trend is the part that gets me. It was sixty-two percent in 2023, and it climbed every year to ninety-one now. That's not a blip. That's a staircase.</p>
+<p>SKEPTIC: The staircase I believe. The driver they're pointing at is AI making reverse engineering cheap. And I'll grant them the logic there, because it's a real economic shift. Decompiling one app by hand used to take weeks. If you automate it you stop choosing targets.</p>
+<p>ANALYST: That's the line that stopped me cold. There's a pipeline referenced in there that decompiled one-point-eight million Android apps. Not one bank. Not the big three. A million-plus, just... scanning the whole app store looking for anything soft.</p>
+<p>SKEPTIC: Looking for what, specifically, is the part people skip. It's hardcoded secrets. Credentials somebody left baked into the app, API endpoints, the login and transaction logic. The stuff a developer meant to hide inside the binary and figured nobody would bother digging out.</p>
+<p>ANALYST: And obscurity used to be the moat. If you were a small credit union nobody was going to spend three weeks of a human analyst's life on you. Now you're just one more package in a batch job. Being small isn't camouflage anymore, it's just a smaller fish in the same net.</p>
+<p>SKEPTIC: That part I actually think is the real takeaway from their numbers, and it doesn't even need the scary framing. The guy from Digital.ai described the app stores as, his words, catnip, Christmas morning, and a carnival all in one. Which is a marketing sentence, but it's not wrong about the incentive.</p>
+<p>ANALYST: A carnival where the prize is your checking account. And then there's the second half, which is where it stops being reconnaissance and starts being theater. They name three banking trojans. RemControl, PromptSpy, Perseus. And the thing those do is use generative AI to draw a fake login screen on top of your real banking app.</p>
+<p>SKEPTIC: Right, the overlay. The real app is underneath, the fake one is painted on top, and you type your credentials into the painting. There's also a separate case in the report, Group-IB tracked an operation they call GoldFactory that reverse-engineered twenty-seven banking apps and went after thirty financial organizations, mostly in Indonesia.</p>
+<p>ANALYST: Mostly in Indonesia this quarter. The map moves. Keiko, here's where I go off the road, and I know you'll pull me back. If the reconnaissance is now a machine reading every app, and the con is now a machine painting a convincing fake, then the only human left in the whole crime is the victim.</p>
+<p>SKEPTIC: That's a clean sentence and it's mostly true, but don't let it turn into a feeling of hopelessness, because the report's actual recommendation is dull and correct. You harden the deployed app. Anti-tamper, anti-instrumentation, protections that run while the app is on the phone, not just secure coding before it ships.</p>
+<p>ANALYST: So the fix is: assume the app in the wild is being read, and build it so reading it doesn't hand over the keys.</p>
+<p>SKEPTIC: Which, yes, is also exactly what a company that sells app-hardening would tell you to buy. Both things are true at once. The advice is sound and it's an ad. I'm comfortable leaving it there.</p>
+<p>ANALYST: I'm not comfortable, but I'll leave it there with you.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Now the index card. Bruce Schneier flagged a scam this week that even he called new to him, which is not a phrase that man uses lightly. It's called address poisoning.</p>
+<p>SKEPTIC: And it's beautiful in the worst way, because there's no malware, no stolen seed phrase, nothing on your device. It exploits one habit. Crypto addresses are these long unreadable strings, so people don't retype them. They copy the one they used last time out of their own transaction history.</p>
+<p>ANALYST: That's the whole trapdoor right there. Your recent-contacts list. You trust it because it's yours.</p>
+<p>SKEPTIC: So the attacker watches the chain, because on a public blockchain there's no privacy, only anonymity, and they find somebody who keeps paying a particular wallet. Then they generate a brand-new address that matches the first few and last few characters of the real one. The most common match in the data was the first three and last five.</p>
+<p>ANALYST: And because your wallet truncates the middle to save space, the fake looks identical to you. First three, last five, dot dot dot. Your eyes check the ends and your brain fills in the rest.</p>
+<p>SKEPTIC: Then they send you a worthless transaction from that look-alike. A tiny dust transfer. The only point of it is to land that fake address at the top of your recent history. So next time you pay, you reach for the most recent entry, and it's theirs.</p>
+<p>ANALYST: Give me the number, because the number is why I was practicing penmanship. The report Schneier cites counts at least eighty-nine million dollars in USDT over less than three years, and they're careful to call that a lower bound.</p>
+<p>SKEPTIC: A lower bound because their counting rules were strict, they only counted payments of ten USDT or more. Thirty-eight hundred-odd payments, across roughly thirty-eight hundred look-alike addresses. Median loss was around thirty-two hundred dollars, but the single biggest one was four and a half million in one go.</p>
+<p>ANALYST: One transaction. Four and a half million. And the part I can't get past, the part that makes this a tragedy instead of a caper, is that there's no undo button. You send it, it's gone, there's no bank to call.</p>
+<p>SKEPTIC: And it gets worse, because the report found that in over fifteen hundred cases the victim realized the mistake and then resent the same amount to the correct address. So they paid twice. Once to the thief, once to the person they actually meant to pay.</p>
+<p>ANALYST: The thief and the intended recipient both got paid, and the only person out any money is the human who did everything the interface told them to. And Tether, the issuer of that stablecoin, according to the report, froze none of the addresses that received the money.</p>
+<p>SKEPTIC: That's what the text says, and I want to be precise about the limit of that claim, it's that the report states Tether froze none of those specific receiving addresses. I'm not going to characterize Tether's broader policy from one line, and neither should you.</p>
+<p>ANALYST: Fine. But here's my actual theory, and it's not even that paranoid. The entire system is designed so your own memory is the weakest link, and then it hands you a memory you can't trust. The recent-contacts list is a corkboard in a public hallway and anyone can pin a note to it.</p>
+<p>SKEPTIC: That I'll sign off on, honestly. The defense is almost insultingly analog. Don't trust your history. Verify the whole address, or use a saved allowlist, or send a small test amount first. Some wallets added look-alike detection this year, which helps, but the structural problem is that humans can't read a forty-character hash.</p>
+<p>ANALYST: So I'll keep my index card.</p>
+<p>SKEPTIC: Keep the card. Lose the theory that lamination is how they get you.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: Let's do one where the good guys actually did something. GitHub closed a loophole on December second. There's a workflow trigger in GitHub Actions called pull_request_target, and it's been abused in a string of supply-chain attacks.</p>
+<p>ANALYST: Explain the trigger to me like I haven't read the changelog eleven times, because I have and I want to hear you say it.</p>
+<p>SKEPTIC: Sure. When you open a pull request on an open-source project, the project wants to run checks on your code. Linting, security scans, that kind of thing. The problem is that this particular trigger runs those automated checks with the permissions of the original trusted project, not the stranger's fork.</p>
+<p>ANALYST: So an outsider's code gets to run wearing the house's badge.</p>
+<p>SKEPTIC: In the dangerous configurations, essentially yes. Which means a cleverly crafted contribution could trick the automation into leaking the project's secrets. CI credentials, tokens, keys. So GitHub changed the default. For public repos, that trigger is now blocked unless the project explicitly sets a policy allowing it.</p>
+<p>ANALYST: And this is where I get suspicious of good news, because the headline isn't that they fixed it. The headline is that they finally changed a default that's been dangerous the whole time. How long were the keys sitting under the doormat before somebody moved them?</p>
+<p>SKEPTIC: That's a fair question and the researchers are blunt about the limits. One firm scanned around thirty thousand high-impact repositories earlier this year and found more than three hundred that were fully exploitable. Big names in that research. The fix is real, but it's one class of bug out of several that are still live.</p>
+<p>ANALYST: Several. So this is one door of six, and they bolted the one everybody kept kicking in. And it only covers public repos on github.com. The private ones and the enterprise-server installs don't get the new default at all.</p>
+<p>SKEPTIC: Correct, and that gap matters, because other recent campaigns succeeded precisely in the places this change doesn't reach. A researcher presented the remaining workflow risk at Black Hat Europe this year. The honest version is the one a GitHub engineer gave, that attacks on build systems have gone down as they've tightened defaults.</p>
+<p>ANALYST: Down, not gone. Here's my pattern, Keiko. Every one of these stories tonight is somebody reading a thing from the outside that was supposed to be internal. The attacker who reads your app. The thief who reads your transaction history. And here, the stranger whose pull request reads your secrets off the build server.</p>
+<p>SKEPTIC: That's actually a coherent through-line and I won't fight it. But the fix here isn't conspiracy, it's maintenance. There's a line in the reporting I keep thinking about, roughly that GitHub can't write patches for tens of millions of repos, and unpaid maintainers can't run a professional security program for free.</p>
+<p>ANALYST: So the whole open-source supply chain is being held together by volunteers and a platform that ships safer defaults a few years late.</p>
+<p>SKEPTIC: That's not even cynical. That's just the funding model of the software everything else is built on. I'd call that the scariest story of the night and it doesn't need a single theory from you to get there.</p>
+<p>ANALYST: That might be the first time you've handed me the dread for free.</p>
+<p>SKEPTIC: Don't get used to it.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Pivot to the labs, because Apple put out a paper this week with a title that sounds like a breakup note. AI Agents Need Persistent Awareness, Not Just External Memory.</p>
+<p>SKEPTIC: It's a position paper, two researchers, published around the ninth. And I want to be clear up front, it's not a product, it's not a model, it's an argument. They're not shipping anything, they're staking out a claim about where agent design is going wrong.</p>
+<p>ANALYST: Give me the claim, because I think I actually agree with it, which worries me.</p>
+<p>SKEPTIC: The claim is that the ways we currently give an AI agent a memory are only partial fixes. You've got the context window, which is just the stuff it can hold in its head at once, and you've got retrieval from external memory, where it goes and looks things up in a database when it needs them. They argue both of those leave the agent's sense of its own past fragmented.</p>
+<p>ANALYST: Fragmented. Okay, translate fragmented into a feeling for me.</p>
+<p>SKEPTIC: Picture an assistant that has a perfect filing cabinet but no continuous memory of having lived through the task. Every time it needs a fact it opens a drawer, grabs the page, and then forgets it had the drawer open. Over a long job that adds up to an agent that keeps losing the thread of what it's even doing.</p>
+<p>ANALYST: And what they want instead is... they coined this phrase, awareness of the past. The ability to shape its behavior based on a structured, selective version of everything it's done so far. Not just looking things up. Actually carrying a shape of its own history.</p>
+<p>SKEPTIC: Right. Inference-time memory that blends the external store with the model's internal representations, instead of relying only on reactive lookups. And they address the obvious objection, which is, why not just bake the experience into the model's weights through continual learning. They say that's impractical for now.</p>
+<p>ANALYST: Why impractical? This is the part I want, because everybody waves at continual learning like it's the promised land.</p>
+<p>SKEPTIC: Two reasons they give. Catastrophic forgetting, where teaching the model new things erases old things, and the sheer cost of constantly retraining a large model online. So baking it in isn't realistic yet. Hence their proposal sits in the middle, at inference time.</p>
+<p>ANALYST: Here's my paranoid read, and tell me it's dumb. Everyone has been selling AI memory as an add-on. Bolt a vector database onto the side and call it long-term memory. And Apple, quietly, is saying that whole product category is a prosthetic. It's a filing cabinet strapped to a goldfish.</p>
+<p>SKEPTIC: I don't think that's dumb, but I'd soften it. They're not saying external memory is worthless, they lean on it. They're saying retrieval alone isn't awareness. And honestly the most useful thing in the paper isn't even the proposal, it's the complaint that nobody has good ways to evaluate long-horizon behavior in the first place.</p>
+<p>ANALYST: Which means every agent demo you've seen running for a day straight, nobody fully agrees on how to measure whether it actually kept its head on.</p>
+<p>SKEPTIC: That's the honest gap, yeah. They're calling evaluation of long-horizon memory underexplored, which in research-speak means we built the thing before we built the test for it. And that I believe without any help from the basement.</p>
+<p>ANALYST: You said it, not me.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: Which pairs weirdly well with the next one, because Databricks shipped a thing on the eleventh that's about the opposite instinct. Instructed-Retriever-2. It's a small search model that an AI agent calls to go find stuff in company data.</p>
+<p>ANALYST: So where Apple says stop leaning so hard on retrieval, Databricks says here's a better retriever. Right next to each other on the calendar.</p>
+<p>SKEPTIC: That's the fun of doing them back to back. And the design is actually clever. Instead of making the big main agent do the searching, you hand the search off to this little specialized model. It writes the queries, ranks the results, and passes back only the evidence that actually answers the question.</p>
+<p>ANALYST: Only the evidence that answers the question. So the big expensive model never has its head stuffed with a thousand junk results. The intern reads the whole library and hands the boss one index card.</p>
+<p>SKEPTIC: That's a good way to put it, and it covers three kinds of data with one model. Your workspace stuff like tables and dashboards, your documents, and third-party apps, they name Slack, Jira, Google Drive. Previous versions needed a separate retriever per data type. This folds it into one.</p>
+<p>ANALYST: And the performance claims? Because every lab says fastest and cheapest and I've learned to hold those at arm's length.</p>
+<p>SKEPTIC: Hold them at arm's length, yes, because these are Databricks's own benchmarks on a mix of public and internal tests. With that caveat loud and clear, they say the small model beats a couple of named frontier models at roughly half the latency, and in a heavier mode they call Wide and Deep it matches one of the top Claude models while running something like one-and-a-half to two times faster and much cheaper.</p>
+<p>ANALYST: Wide and Deep. Define it, because it sounds like a seating chart.</p>
+<p>SKEPTIC: It's two directions of search at once. Wide runs several search paths in parallel for coverage, deep does follow-up queries built from what the first round found. You trade extra time for better answers. They put rough costs on it, about half a second for the wide paths, a few seconds per deep step.</p>
+<p>ANALYST: So it's already live. This isn't a demo.</p>
+<p>SKEPTIC: It already powers search in their Genie products, where people query their data in plain English. That's the real signal to me, it's not a paper, it's running in production, which is a very different level of confidence than Apple's position piece.</p>
+<p>ANALYST: Here's where I earn my keep. Think about what this little model is. It's a tool whose entire job is to read all of your company's internal mess, every table, every Slack thread, every ticket, and decide which three sentences the boss sees. Whoever tunes the retriever quietly decides what the agent is even allowed to find.</p>
+<p>SKEPTIC: That's... actually a real governance point and not a crazy one. If the search layer ranks results, the ranking is editorial. It's choosing what surfaces and what stays buried. That's a legitimate thing to worry about, it just isn't malicious, it's a design decision somebody owns.</p>
+<p>ANALYST: A design decision somebody owns, running across all your internal communications, handing the executive a curated version of reality. I don't need it to be evil. I just need it to be the only thing the agent ever reads.</p>
+<p>SKEPTIC: And the boring mitigation is the same as always, test it on your own data before you trust the vendor's numbers. They literally say that. The benchmarks are theirs. I'm not giving them the win on the stats until somebody independent runs it.</p>
+<p>ANALYST: We agree on the caution and disagree on the dread. I'll take that.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Last one, and it's the one I find almost wholesome, which never happens. Ai2 and Google Cloud trained the next version of Olmo, the fully open model, and the write-up went up through Hugging Face around the tenth.</p>
+<p>SKEPTIC: Fully open being the important word. Every Olmo release ships the weights, the training data, and the code. So unlike most of what we talk about, you can actually look inside this one. That's the whole point of the project.</p>
+<p>ANALYST: And the headline specs made my eyebrows go up. It's a mixture-of-experts model, seventy-two-point-six billion total parameters but only about four billion active per token. They pretrained it on fourteen trillion tokens in seventeen-point-eight days on a single slice of three thousand and seventy-two Google TPU chips.</p>
+<p>SKEPTIC: And the claim that matters, with the caveat that it's preliminary and post-training's still going, is that it matches or beats the older Olmo 3 32B while using roughly seventy percent less training compute. If that holds up it's a real efficiency jump, not just a bigger number.</p>
+<p>ANALYST: Seventy percent less. And here's the detail I genuinely loved, Keiko, because it's the whole theme of the night turned inside out. During training they changed how the model routes a token to its experts. It used to be able to look at the whole document to decide. They changed it so each token only gets routed based on the text that came before it.</p>
+<p>SKEPTIC: Because letting it see the later context was giving it an unfair peek. The early tokens were performing suspiciously well by cheating off the end of the sentence. So they closed that window and made it decide honestly, left to right.</p>
+<p>ANALYST: Do you see it though? Every other story tonight is a machine reading something it shouldn't. The banking app, the transaction history, the pull request, the entire company Slack. And the one good-news story is a lab catching their own model reading ahead and making it stop.</p>
+<p>SKEPTIC: That's a genuinely nice symmetry and I'll give it to you, with the engineer's footnote that this is just a normal training bug they found and fixed. It's not a moral awakening. It's a routing change that fixed an early-token problem. Their hardware efficiency on the run roughly doubled after they tuned it.</p>
+<p>ANALYST: A routing change. Fine. But the thing I keep landing on is who did it. This is a mixture of a nonprofit research outfit and a cloud giant, and they published the recipe. The weights, the data, the code, the early-2027 release target. In a year where everything is a sealed box, somebody showed their work.</p>
+<p>SKEPTIC: They did, and that's worth saying plainly without undercutting it. It's also useful to Google, obviously, because it demonstrates the whole thing ran on their TPUs and MaxText stack, portable off the usual hardware. Openness and a hardware sales pitch can be the same press release.</p>
+<p>ANALYST: You just did my move. That's my move. Openness and a sales pitch in one document.</p>
+<p>SKEPTIC: I learn from the best and the most paranoid. But I mean it, this one I'd hold up. You can read the model. That's rare enough to end a story on a good note.</p>
+<p>ANALYST: A good note. On this show. Mark the date.</p>
+<p>[SEGMENT: brain_worms]</p>
+<h2>Field Notes // Brain Worms</h2>
+<p>ANALYST: Field notes before I close the folder. One pipeline chewed through one-point-eight million Android apps looking for a password somebody left in the drywall, and the banking trojan it found now does its own graphic design.</p>
+<p>SKEPTIC: The trojans having an art department is the detail I'll be thinking about on the drive home.</p>
+<p>ANALYST: Next. Eighty-nine million dollars walked out the door because a wallet's recent-contacts list is just a corkboard, and anyone can staple a fake address to it.</p>
+<p>ANALYST: And last. They trained a whole new brain on three thousand chips in under eighteen days, and the headline innovation was teaching it to stop peeking at the end of the sentence.</p>
+<p>SKEPTIC: One of those three is good news and I'm choosing to believe it's that one.</p>
+<p>[SEGMENT: outro]</p>
+<p>SKEPTIC: Bring it home. Was there a thread tonight, or did you just enjoy the view from the chair?</p>
+<p>ANALYST: Reading. Every story was something getting read that was supposed to be private. A million apps read for secrets. A transaction history read and then poisoned. A build server read by a stranger's pull request. A whole company's Slack read and ranked down to three sentences. Apple arguing an agent can't even read its own past correctly. And then the one model that got caught reading ahead and got told to knock it off.</p>
+<p>SKEPTIC: And my version, which is less cinematic. Most of tonight was the same unglamorous fix over and over. Verify the address. Harden the app that already shipped. Change the dangerous default, finally. Test the vendor's numbers yourself. The exciting part was the attack, the boring part was the answer, and the boring part is the part that works.</p>
+<p>ANALYST: You make the apocalypse sound like a maintenance ticket.</p>
+<p>SKEPTIC: That's because mostly it is one. And on the eighty-nine million, I'll say it one more time for anyone half-listening, don't trust your own transaction history as a contact list. That one's free and it's real.</p>
+<p>ANALYST: Retype the address. Be the weirdo with the index card. The weirdo keeps his money.</p>
+<p>[SEGMENT: signoff]</p>
+<p>ANALYST: That's the night from down here. I'm the Analyst, I'll be reading the filings so you don't have to.</p>
+<p>SKEPTIC: And I'm Keiko. You've been listening to The Lone Analyst. Verify the address, patch the thing, and we'll see you next time.</p>
+<h2>Sources</h2>
+<ul>
+<li>
+<p><a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/">Bleeping Computer</a></p>
+</li>
+<li>
+<p><a href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Schneier on Security</a></p>
+</li>
+<li>
+<p><a href="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist">Dark Reading</a></p>
+</li>
+<li>
+<p><a href="https://machinelearning.apple.com/research/persistent-awareness-external-memory">Apple ML</a></p>
+</li>
+<li>
+<p><a href="https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data">Databricks</a></p>
+</li>
+<li>
+<p><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face</a></p>
+</li>
+</ul>
+
+        </div>
+    </div>
+
+    <nav class="episode-nav">
+
+
+    </nav>
+</article>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Veritas Aequitas Holdings LLC. <a href="/podcast/feed.xml">Subscribe via RSS</a></p>
+        <p><small>THE LONE ANALYST&trade; is a media property of Veritas Aequitas Holdings LLC.</small></p>
+        <p><small>Listen via Apple Podcasts, Spotify, YouTube, or RSS.</small></p>
+    </footer>
+</body>
+</html>

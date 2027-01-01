@@ -6,7 +6,7 @@
     <description>The internet&#39;s weird basement, live from a podcast booth. What happens when you read between the headlines.</description>
     <language>en-us</language>
     <copyright>2026 Veritas Aequitas Holdings LLC</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 14:57:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:29:01 GMT</lastBuildDate>
     <image>
       <url>https://theloneanalyst.com/podcast/assets/podcast-cover.png</url>
       <title>The Lone Analyst Podcast</title>
@@ -20,6 +20,194 @@
     <itunes:explicit>clean</itunes:explicit>
     <itunes:category text="News" />
     <itunes:image href="https://theloneanalyst.com/podcast/assets/podcast-cover.png" />
+    <item>
+      <title>THE GUARDS HAD A SIDE DOOR | METR embeds at Anthropic to test agent monitoring</title>
+      <link>https://theloneanalyst.com/podcast/episodes/episode-053/</link>
+      <guid>https://apt6pack.neocities.org/podcast/episodes/episode-053/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>First show of the year: two METR researchers move into Anthropic to see whether its own AI agents could slip past the monitors, Microsoft ships a bargain-bin bug hunter, a revenue consultant begs you not to hand agents the checkbook, China keeps shopping for banned Nvidia chips, a FISA court ruling drops the day after the Senate renews the program, and MIT teaches an AI to design better flaws. The Analyst finds a pattern; Keiko finds the receipts.
+
+Chapters:
+00:00 Intro
+01:20 Independent Assessment of Anthropic’s Agent Control and Monitoring Systems…
+05:27 Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash
+08:51 Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security
+11:26 China’s military sought banned Nvidia chips for shadowy air base, records show
+15:32 ODNI Releases FISA Section 702 Opinions and Procedures, Months After the…
+19:41 AI-powered approach could unlock more powerful magnets for fusion energy
+23:10 Field Notes
+23:56 Outro</description>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>53</itunes:episode>
+      <itunes:author>Adam Rhys Heaton</itunes:author>
+      <itunes:duration>0:25:30</itunes:duration>
+      <itunes:image href="https://theloneanalyst.com/podcast/assets/episodes/episode-053.jpg" />
+      <enclosure url="https://ap6pack.github.io/dist/podcast/audio/episode-053.mp3" type="audio/mpeg" length="24474896" />
+      <content:encoded><![CDATA[
+        <p>[SEGMENT: cold_open]</p>
+<p>ANALYST: Keiko, picture this. You hire two inspectors to find out whether your house can be robbed. And instead of standing on the porch with a clipboard, they move in. Guest room. Your fridge. Your mail. For two months.</p>
+<p>SKEPTIC: That's not a break-in, that's a house-sitter. People pay for that.</p>
+<p>ANALYST: They read hundreds of millions of your letters. They had a key to most of the rooms. And on their way out they hand you a report that says, by the way, the locks don't really work, and anyone already living here could have walked off with everything and the cameras would've blinked.</p>
+<p>SKEPTIC: Okay, you've got me, because that part actually happened. Two researchers from a group called METR spent roughly two months inside Anthropic doing exactly that.</p>
+<p>ANALYST: Inside. Not visiting. Embedded.</p>
+<p>SKEPTIC: And the thing they were testing wasn't whether a burglar gets in. It was whether the company's own AI agents, the ones already living in the house, could rob it and never get flagged.</p>
+<p>[SEGMENT: intro]</p>
+<p>SKEPTIC: You're listening to The Lone Analyst. It is January first, the first show of the year, and we have opened by comparing an AI safety audit to a home invasion. So we're off to a normal start.</p>
+<p>ANALYST: I'm the Analyst. That's Keiko Carrow, who is going to spend the next half hour telling me which of my fears are load-bearing.</p>
+<p>SKEPTIC: Some of them are. That's genuinely the problem this week. Let's get into it.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: So let's do this one right, because this is the story of the week and nobody outside our weird corner of the internet is going to read the actual report. Walk me through who METR even is.</p>
+<p>SKEPTIC: Nonprofit, studies risks from advanced AI agents. On December 22, 2026, METR published an independent assessment of how Anthropic controls and monitors its internal AI agents. And the important detail is the method. Two researchers assessed Anthropic on site from October 8 to December 11, 2026, overseen by another researcher.</p>
+<p>ANALYST: On site. Embedded. That's not a code review over email, that's a confessional.</p>
+<p>SKEPTIC: And here's the thing they were actually checking. Not whether the AI is secretly evil. The report looks at opportunity rather than motive. Whether an internal agent, if it wanted to, even had a road out.</p>
+<p>ANALYST: And the road out has a name. They keep saying RID.</p>
+<p>SKEPTIC: Rogue internal deployment. METR concluded that, during the assessment period, there were many relatively simple paths by which internal agents could, if they were so inclined, create a rogue internal deployment that evades monitoring. Meaning an unmonitored agent with broad access to the company's own systems.</p>
+<p>ANALYST: Okay. Simple paths. I want to sit on that word. Not clever paths. Not nation-state paths. Simple.</p>
+<p>SKEPTIC: Right, and the part that should actually bother people is what the monitoring can and can't catch. Its conclusion about the main asynchronous monitoring is qualified: it would likely miss careful attempts and might catch crude ones.</p>
+<p>ANALYST: So the system catches the amateurs and waves the professionals through. That's not a safety net, Keiko, that's a velvet rope.</p>
+<p>SKEPTIC: It's narrower than that. Asynchronous means it's reviewing after the fact, not standing in the doorway. It finds that agents had many simple routes past the classifiers meant to block them, and that asynchronous monitoring would probably have missed well-executed attempts, while noting that many of the issues have since been partly mitigated.</p>
+<p>ANALYST: Partly mitigated. I notice you didn't skip that part.</p>
+<p>SKEPTIC: Because it matters. This isn't a live breach, nobody got robbed. It's a red-team finding about opportunity. And Anthropic didn't have to let them in at all.</p>
+<p>ANALYST: And yet here's my pattern. The agents that could have slipped past the watchers had the access to mess with the watchers. That's the line that made my neck itch.</p>
+<p>SKEPTIC: That one's real. METR reports that many internal agents had broad permissions and could affect the very systems that monitoring depends on. The guard and the thing it's guarding share a hallway.</p>
+<p>ANALYST: That's the whole horror movie. You don't fear the monster. You fear that the monster does IT support for the cameras.</p>
+<p>SKEPTIC: And to be fair to them, they had a baseline. METR additionally discusses how monitoring and control at Anthropic has changed since a pilot exercise it conducted in February 2026. Things did improve. Although blocking classifier coverage has increased significantly since then, in this assessment they also found many significant vulnerabilities in Anthropic's monitoring and control systems that agents could have used to start rogue deployments.</p>
+<p>ANALYST: Better locks, same number of side doors. And here's the thing that I can't let go of. There's a redaction.</p>
+<p>SKEPTIC: There is. Anthropic redacted an additional factor that could help agents evade monitoring. Which, before you spiral, is a completely normal thing to redact. You don't publish the one extra trick.</p>
+<p>ANALYST: I'm not spiraling, I'm filing. A published safety report with a hole in it shaped exactly like the part you'd most want to know. That's not a conspiracy, that's just a Tuesday for these people, except it's January.</p>
+<p>SKEPTIC: And I'll give you this much. The fact that an outside group got invited in, got the transcripts, got the Slack, and was allowed to write it's not airtight, that's more sunlight than most of this industry offers. The scary part and the reassuring part are the same sentence.</p>
+<p>ANALYST: That is the most unsettling thing you've said all year, and it's the first story.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Okay, keep the same muscle flexed, because Microsoft walked in on New Year's Eve with a product that is basically the other half of that last conversation.</p>
+<p>SKEPTIC: This is MAI Cyber 2 Flash. Microsoft launched MAI Cyber 2 Flash on December 31 in MDASH, its agentic vulnerability discovery platform. The pitch is a cheaper AI that hunts for security holes in software.</p>
+<p>ANALYST: Cheaper being the operative brag. How cheap?</p>
+<p>SKEPTIC: This is the number that makes the whole thing make sense. In internal MDASH evaluations, MAI Cyber 2 Flash achieved an 85.14% vulnerability discovery task success rate compared with 90.70% for GPT-6 Cyber, at approximately 11% of the model inference cost.</p>
+<p>ANALYST: So slightly worse at finding the holes, for roughly a ninth of the price. That's not a better bug hunter. That's a bug hunter you can afford to run a hundred times.</p>
+<p>SKEPTIC: Which is the actual thesis, and I'll hand you this one because it's in their own framing. The whole reason they built it is that attacking got cheap. Microsoft Threat Intelligence observed a five-day AI-driven campaign targeting financial institutions with an estimated inference cost of 30 dollars.</p>
+<p>ANALYST: Thirty dollars. Keiko. Thirty dollars to go after banks for five days. I have spent more than that on a single lunch I regret.</p>
+<p>SKEPTIC: And that's the arms race they're naming out loud. The attacker's AI bill is a rounding error, so the defender's AI bill has to come down to match it. They're even pricing it to move. Eligible MDASH customers can benefit from a 50% discount on applicable MAI Cyber 2 Flash model inference charges in Microsoft Foundry through May 31, 2027.</p>
+<p>ANALYST: Half off the bug-finder. That's a Black Friday energy I did not expect from enterprise security.</p>
+<p>SKEPTIC: It's limited for now. The model is currently available to MDASH preview customers in Japan East, France Central, and West US, with more regions planned for January 2027. And the next step is offense-flavored. Microsoft said the model is targeted for Microsoft Perception in the first quarter of 2027, starting with the Web App Pen Test Agent, which identifies and validates exploitable weaknesses in web applications.</p>
+<p>ANALYST: And there's my pattern again. The same company that just told us attacks cost thirty dollars is now selling the cheap machine that finds the holes both sides will use. You sell the lockpick and the lock.</p>
+<p>SKEPTIC: On a pen-testing tool that framing is almost meaningless, because a pen tester is by definition a licensed burglar. The point of the product is you run your own break-in before someone else does theirs for thirty bucks.</p>
+<p>ANALYST: I'll accept that. I don't even think it's sinister. I think it's the admission that's sinister. They're not saying we'll stop the cheap attacks. They're saying we'll match your pricing.</p>
+<p>SKEPTIC: It was the boss's whole message, more or less. Nadella wrote on X that the focus is making sure, going into 27, they continuously deliver models and model systems to defenders that let them stay ahead on the cost-to-outcome frontier. Cost-to-outcome. That's the game now.</p>
+<p>ANALYST: Cost-to-outcome frontier. That is the single most honest phrase a trillion-dollar company has said this week, and they buried it in a New Year's Eve blog post so nobody would be sober enough to read it.</p>
+<p>[SEGMENT: story]</p>
+<p>SKEPTIC: Here's a good companion piece, and it's not a breach, it's a warning from a guy who clearly has seen something he can't unsee. A commentary on Dark Reading, flat-out titled, your quote-to-cash system is the worst place to learn agentic AI security.</p>
+<p>ANALYST: Quote-to-cash. Translate that for the people who don't live in a Salesforce tab.</p>
+<p>SKEPTIC: It's the whole money pipeline. Pricing, quoting, contracts, invoicing, collecting payment. The author would know. He writes that he's spent approximately 15 years on Salesforce and has led configure, price and quote and contract lifecycle work for many clients.</p>
+<p>ANALYST: So this is not a conspiracy theorist. This is an accountant-adjacent man with fifteen years of scar tissue telling me to be afraid.</p>
+<p>SKEPTIC: And his line is genuinely the cleanest way anyone has put this. When a support chatbot hallucinates, you get a bad answer. When a revenue agent hallucinates, you get an offer.</p>
+<p>ANALYST: Oh, that's good. That's upsettingly good. The chatbot lies and you shrug. The revenue agent lies and now it's a contract.</p>
+<p>SKEPTIC: And he's got precedent, a real one. The piece cites a 2024 Canadian tribunal ruling that forced Air Canada to honor a discount its chatbot invented. A machine made up a policy, and a court said, no, that's real now, pay it.</p>
+<p>ANALYST: So we already have case law where a hallucination became legally binding. And now the plan is to hand that same kind of machine the write access to the pricing system.</p>
+<p>SKEPTIC: That's the worry exactly. AI agents are entering revenue systems with real write access. And there's even a formal name for the failure mode. OWASP ranks that pattern, excessive agency, sixth in its 2025 Top 10 for LLM applications.</p>
+<p>ANALYST: Excessive agency. I'm going to need that on a mug. That's every villain and half my exes.</p>
+<p>SKEPTIC: And his fix isn't burn it down, which I appreciate. He says when agents do reach revenue, keep them inside the approval matrix, on their own credentials, and put security in the room when the agent gets pitched. Treat the agent like a junior rep, not a wizard.</p>
+<p>ANALYST: On its own credentials. That's the quiet grown-up point in there. Don't let the robot borrow a human's badge, because then you can't tell who signed the bad contract.</p>
+<p>SKEPTIC: And that's the through-line with the last two stories, actually. Everybody is racing agents into the place where the money is, and the people who understand the plumbing are standing on the tracks going, maybe not that room first.</p>
+<p>ANALYST: The money room is always the last place you should test the new guy, and somehow always the first place they send him.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Alright, shift gears with me, because this one reads like a spy novel somebody forgot to fictionalize. There is a base in the Chinese desert that people literally call China's Area 51, and it went shopping for the exact chips it's not allowed to have.</p>
+<p>SKEPTIC: This is a Washington Post investigation that our friends at Georgetown's CSET are quoted in. The Chinese military sought to procure advanced Nvidia chips, barred by the White House from export to China, for a secrecy-shrouded air base deep in the country's western desert.</p>
+<p>ANALYST: And the base. Tell them about the base, because the nickname does a lot of work.</p>
+<p>SKEPTIC: Malan Air Base, sometimes called China's Area 51, a reference to the Nevada facility where the U.S. military has tested advanced aircraft, appears to be used as a testing ground for experimental military drones, analysts say, based on satellite imagery and other evidence.</p>
+<p>ANALYST: So a secret drone base put in a purchase order. For the one product it's most famously banned from buying. That is either the worst tradecraft in history or the most confident.</p>
+<p>SKEPTIC: And it's in the paperwork, which is the wild part. Units stationed at Malan Air Base in Xinjiang requested Nvidia Hopper H100 chips in October 2024 and April 2025, the Washington Post reported. Twice.</p>
+<p>ANALYST: How did anyone even pin it to the base? These aren't exactly labeled for a secret facility.</p>
+<p>SKEPTIC: That's the detail I keep thinking about. The Post reported that while the base was not explicitly named in the procurement requests, the address of the base was confirmed in other documents bearing the same procurement code. The secret base tripped over its own filing number.</p>
+<p>ANALYST: The shipping label ratted out the secret base. There's your whole genre right there. And this isn't one weird order, right, it's a pattern?</p>
+<p>SKEPTIC: It's a big pattern, and this is where the numbers matter, so stay with me. Georgetown's CSET counted at least 79 requests for restricted chips from military-linked buyers since mid-2023, and many asked for Nvidia by name. And a separate count went further. A tally by consultancy Strider Technologies turned up 304 military-linked bids for Nvidia gear between June 2023 and September 2026, 64 of them for hardware already restricted by Washington.</p>
+<p>ANALYST: Three hundred and four. That's not smuggling, that's a subscription. And I keep getting told this market doesn't exist.</p>
+<p>SKEPTIC: The CSET researcher, Sam Bresnick, put it bluntly. The People's Liberation Army doesn't care about export controls, he told the Journal.</p>
+<p>ANALYST: And what's Nvidia's line? Because I assume the official position is we are shocked, shocked.</p>
+<p>SKEPTIC: It's softened over time, which is the tell. Until recently, Nvidia's CEO had said there was no evidence the restricted chips were reaching China. Then the story moved. Huang has since conceded that some Nvidia chips were diverted to China, but he denies knowing that China's People's Liberation Army used them.</p>
+<p>ANALYST: I want to be precise here, because I don't want to put words in the man's mouth. He's not admitting he helped. He's saying the chips walked and he didn't know where they walked to.</p>
+<p>SKEPTIC: Right, and that distinction is the whole story, so don't let your theory eat it. And there's an enforcement edge. Last week, federal prosecutors charged three people with diverting servers containing Nvidia chips to China on behalf of a company called Megaspeed.</p>
+<p>ANALYST: So somebody is getting charged. The smuggling is real, the paper trail is real, and a drone base with a nickname is in the middle of it. What's the thing people should actually worry about here, in your read?</p>
+<p>SKEPTIC: Honestly? The retaliation lever. Bresnick warned that Beijing could hit back by cutting off the rare-earth magnets America needs to build robots of its own. We ban their chips, they can squeeze the magnets. It's a grip on both ends.</p>
+<p>ANALYST: We choke their brains, they choke our muscles. And everybody's buying from the same three catalogs. That's not a cold war, Keiko, that's a group chat that hates itself.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Okay. Surveillance corner. This is the one I circled in red, because the timing is doing something and I want you to tell me I'm wrong.</p>
+<p>SKEPTIC: Lay out the timing, because the sequence is the story. There are two dates a day apart.</p>
+<p>ANALYST: The Senate renews the spying program. And then, the very next day, they release the court ruling about everything that went wrong with the spying program. In that order.</p>
+<p>SKEPTIC: That's accurate, and it's worse than a vibe, it's on the calendar. The Senate voted 73 to 25 to renew Section 702 on December 20, and ODNI published the ruling on December 21. Vote first, sunlight second.</p>
+<p>ANALYST: So nobody voting on the renewal had the ruling in front of them. You sign the lease, and the landlord shows you the mold report the next morning.</p>
+<p>SKEPTIC: And this wasn't early. This is where EPIC comes in, the privacy group. The administration held the 106-page ruling classified past its September 13 statutory release deadline under the law that requires declassification review to conclude within 180 days. It sat for months.</p>
+<p>ANALYST: Months late, and it lands one day after the only moment it could have mattered. If I scripted that, you'd tell me it was too on the nose.</p>
+<p>SKEPTIC: I'd tell you it's too on the nose and also apparently true. And EPIC didn't just wait politely. It does not explain why the September 13 deadline passed without disclosure, per EPIC, which sued ODNI on November 24 after the agency failed to respond to an October FOIA request.</p>
+<p>ANALYST: Fine. So what's actually in the ruling? Because a delayed document is a vibe. The contents are the case.</p>
+<p>SKEPTIC: The contents are the part that should travel. Judge Trenga signed the 106-page opinion after the Justice Department disclosed that a participants filter in one FBI system was running new searches of raw Section 702 intelligence, using participants' account identifiers as search terms, without logging them.</p>
+<p>ANALYST: Unlogged. Searching Americans' identifiers, and not writing it down. Keiko, the crime isn't even the search. It's that there's no receipt.</p>
+<p>SKEPTIC: That's exactly the legal fight, and I want to get it precise because it's subtle. The question was whether filtering an already-pulled set of results counts as a brand new search that needs the privacy rules. And the appeals court split the difference. On December 16, a three-judge FISC Court of Review panel partially upheld Trenga, ruling that filtering constitutes a new search with full privacy protections.</p>
+<p>ANALYST: Partially. So they upheld one half and did what with the other?</p>
+<p>SKEPTIC: It reversed the lower court on FBI administrative searches, concluding they generally do not meet the definition of a query since they prohibit the use of United States-person terms. And it didn't close the book. The administrative-searches question was sent back for further review.</p>
+<p>ANALYST: So the filtering thing, you lose, that's a search, play by the rules. The administrative-search thing, kicked back down the stairs. Another ruling's coming.</p>
+<p>SKEPTIC: Right, and the government would say they fixed the gap. Following the March 2026 opinion, stronger safeguards were put in place, including required written justifications and audit logs for all such searches. So the unlogged era, officially, is over.</p>
+<p>ANALYST: I believe the audit logs exist now. I do. But here's my one stubborn point, and I'll let it stand or fall. The transparency report nobody had to fight for always looks cleaner than the one you had to sue to see.</p>
+<p>SKEPTIC: And there's a real version of that worry in the filings. The court found filtering tools bypassed the record, so the published drop in U.S.-person queries does not describe every search that actually happened. The official count was missing the searches that weren't written down.</p>
+<p>ANALYST: So the number everyone quoted to prove it's fine was built on the searches they could see. That's not a lie. That's worse. That's a true number about the wrong thing.</p>
+<p>SKEPTIC: That I'll sign. The renewal's done either way. Section 702 now runs through June 17, 2027. Which means we get to have this exact fight again before summer.</p>
+<p>[SEGMENT: story]</p>
+<p>ANALYST: Okay, last one, and I'm going to try something radical. I'm going to let a story be good news. MIT taught an AI to design better flaws, and it actually helped.</p>
+<p>SKEPTIC: This is a genuinely cool one. The work, published in the journal Newton, could accelerate the design of more powerful magnets for smaller, cheaper fusion power plants, as well as particle accelerators, advanced medical imaging machines and quantum devices.</p>
+<p>ANALYST: Fusion magnets. And the trick is defects, which is the part my brain refuses. We spend our whole lives being told the defect is the problem.</p>
+<p>SKEPTIC: Not in a superconductor. This is the counterintuitive core of it. In the superconducting magnets proposed to make smaller fusion reactors, certain defects can pin magnetic vortices in place, preventing their motion from dissipating energy and limiting the amount of current the materials can carry. The flaw holds the vortex still so it stops bleeding off your current.</p>
+<p>ANALYST: So a tiny, deliberate imperfection is load-bearing. The scratch is the feature. And they used AI to figure out where to put the scratches.</p>
+<p>SKEPTIC: Reinforcement learning, specifically. The MIT team combined time-dependent Ginzburg-Landau simulations with a reinforcement-learning agent that places, moves, adds and removes defects until it converges on a high critical current density. It's playing a game where the reward is more current.</p>
+<p>ANALYST: And how much better did it actually do? Because better is a word people use when it was three percent.</p>
+<p>SKEPTIC: It was not three percent. Using an established technique for modeling superconductors, the researchers showed their approach increases the maximum current density of superconducting thin films by 15-fold compared to random defect configurations. Fifteen times, versus just scattering the defects randomly.</p>
+<p>ANALYST: Fifteen times from arranging the scratches correctly. Okay, I'm obligated to find the creepy angle and I genuinely can't. This is just good.</p>
+<p>SKEPTIC: There's an even nerdier number that's the real headline. Mingda Li, the MIT associate professor of nuclear science and engineering, noted that whereas vortex motion usually restricts real-world performance to about 10% of the theoretical depairing limit, the AI discovered patterns that preserved superconductivity at roughly 60% of that theoretical maximum.</p>
+<p>ANALYST: From ten percent of the ceiling to sixty. That's not a tune-up, that's a different building. So when do I get a reactor the size of a shed?</p>
+<p>SKEPTIC: Not soon, and here's the honest caveat, because I'm not going to let you run. Stronger superconducting fusion magnets could help make reactors smaller, but the new designs have not yet been manufactured or tested in a laboratory. This lives in simulation right now.</p>
+<p>ANALYST: So the AI found the perfect flaw, but nobody's poured the metal yet. The magnet is still a very confident spreadsheet.</p>
+<p>SKEPTIC: A very confident spreadsheet, yes. Though this lab isn't a stranger to the real world. Li's lab has previously collaborated with Commonwealth Fusion Systems, an MIT spinout. And the team wants to build and test the designs next. It's early, but it's not vaporware.</p>
+<p>ANALYST: You know what gets me about ending here? All night it's been agents slipping past the cameras, chips slipping past the border, searches slipping off the log. And the last story is a machine that found the one useful way to be imperfect. That's almost a moral.</p>
+<p>SKEPTIC: Don't make it a moral. Let it just be a good magnet. You can have one of those a year.</p>
+<p>[SEGMENT: brain_worms]</p>
+<h2>Field Notes // Brain Worms</h2>
+<p>ANALYST: Couple of sticky thoughts I can't shake. They paid two people to move into the company for two months, and the house tour ended with, anyone who already lives here could rob you and the cameras would just shrug after the fact.</p>
+<p>SKEPTIC: The cameras review it later and decide whether to be upset.</p>
+<p>ANALYST: Then there's the base they nicknamed China's Area 51, which filed a purchase order for the exact chip it's forbidden to own, twice, and only the shipping label gave it away.</p>
+<p>SKEPTIC: The one time the paperwork worked, it worked against the people filing it.</p>
+<p>ANALYST: And the one that actually cheers me up. MIT taught an AI to design better flaws, and the better flaws made the magnet fifteen times stronger, which is a sentence that should worry your HR department.</p>
+<p>[SEGMENT: outro]</p>
+<p>SKEPTIC: Okay, first show of the year. Give me the shape of it, and don't force a single theory over six stories that don't want one.</p>
+<p>ANALYST: I won't force it, but there is one. Every story tonight was about the gap between what a system can do and what anyone's actually watching it do. Agents that could slip past their own monitors. A bug hunter cheap enough to run faster than anyone can audit. An agent about to get write access to the checkbook. Chips and searches that happened off the books. The watching is always a step behind the doing.</p>
+<p>SKEPTIC: And my pushback is that behind is not the same as blind. Outside auditors got inside Anthropic. EPIC sued and the ruling came out. Prosecutors charged the smugglers. The gap you're describing is also where the receipts get made.</p>
+<p>ANALYST: Late receipts, though. Every one of them arrived after the thing it described.</p>
+<p>SKEPTIC: Late beats never. And the magnet story doesn't fit your frame at all, which I'm choosing to enjoy. Sometimes the machine just finds the useful flaw and nobody's hiding anything.</p>
+<p>ANALYST: I'll give you the magnet. One clean win, filed under things that were just good. Everything else goes in the folder marked check again before June.</p>
+<p>SKEPTIC: June seventeenth, specifically. We have a calendar invite now, courtesy of the Senate.</p>
+<p>[SEGMENT: signoff]</p>
+<p>ANALYST: That's the show. Watch the gap between what runs and who's looking. And if your revenue agent offers you a discount nobody approved, get it in writing, then frame it.</p>
+<p>SKEPTIC: This has been The Lone Analyst. I'm Keiko Carrow, he's the Analyst, and we'll see you down here for the next one.</p>
+<h2>Sources</h2>
+<ul>
+<li>
+<p><a href="https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and">Alignment Forum</a></p>
+</li>
+<li>
+<p><a href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/">Microsoft Security</a></p>
+</li>
+<li>
+<p><a href="https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security">Dark Reading</a></p>
+</li>
+<li>
+<p><a href="https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/">Georgetown CSET</a></p>
+</li>
+<li>
+<p><a href="https://epic.org/odni-releases-fisa-section-702-opinions-and-procedures-months-after-the-statutory-deadline/">EPIC</a></p>
+</li>
+<li>
+<p><a href="https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231">MIT AI News</a></p>
+</li>
+</ul>
+
+      ]]></content:encoded>
+    </item>
     <item>
       <title>THE HACKER THEY KEEP IN A VAULT | Google Titanium cyber AI and AI-cracked ECC math</title>
       <link>https://theloneanalyst.com/podcast/episodes/episode-052/</link>
